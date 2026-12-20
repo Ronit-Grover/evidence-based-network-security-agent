@@ -35,12 +35,19 @@ No classification uplift or measured energy/carbon savings are claimed. Incorrec
 
 Tested MacBook Air M2, 8 GiB unified RAM, macOS arm64, Python 3.12.3, Ollama 0.40.16, Qwen3-4B-Instruct-2507 GGUF Q4_K_M (2,497,280,480 bytes), Tectonic for PDF. Python pinned dependencies in requirements.txt. The open Qwen licence is Apache 2.0. No Ollama weights, venv, cache, raw dataset or serialized detector committed automatically.
 
-Install the exact trusted RF artifact separately (39,521,386 bytes SHA-256 c3fa1568615e8f2616c200a601eb0bf04e7ba0296f810a6dfaf4eb38705add9a). Repository alone is insufficient until author-approved distribution/access and model digests are resolved. Do not load untrusted serialized objects. See [Reproducibility](submission_docs/REPRODUCIBILITY.md) for complete commands, exact alias and GGUF hashes, model sources, local setup, offline PDF cache, unit tests and historical replay. Use new output paths.
+Install the exact trusted RF artifact separately from the [v1.0.0 frozen Random Forest release](https://github.com/Ronit-Grover/evidence-based-network-security-agent/releases/tag/v1.0.0). Download **netslab-frozen-rf-v1.zip** from the release assets (the GitHub-generated source archives do not contain the detector). The detector is 39,521,386 bytes; SHA-256: c3fa1568615e8f2616c200a601eb0bf04e7ba0296f810a6dfaf4eb38705add9a. Verify the release ZIP and its internal manifest before installation. The repository alone does not contain the model; the exact Qwen artifact and local dependencies are also required. Do not load untrusted serialized objects. See [Reproducibility](submission_docs/REPRODUCIBILITY.md) for complete commands, exact alias and GGUF hashes, model sources, local setup, offline PDF cache, unit tests and historical replay. Use new output paths.
 
 ```sh
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python setup-artifacts.py /path/to/authorized/release
+# Download netslab-frozen-rf-v1.zip from the v1.0.0 release page first.
+RF_RELEASE_ZIP="$HOME/Downloads/netslab-frozen-rf-v1.zip"
+printf '%s  %s\n' '21f7a145f4f94a063559981caf6c4089ba8efb76640c97bef0b678f2b2ca0204' "$RF_RELEASE_ZIP" | shasum -a 256 -c -
+mkdir -p .local
+RF_RELEASE_DIR=$(mktemp -d "$PWD/.local/rf-release.XXXXXX")
+unzip -q "$RF_RELEASE_ZIP" -d "$RF_RELEASE_DIR"
+(cd "$RF_RELEASE_DIR" && shasum -a 256 -c SHA256SUMS.txt)
+.venv/bin/python setup-artifacts.py "$RF_RELEASE_DIR"
 ollama pull qwen3:4b-instruct
 ollama create netslab-qwen3-4b -f Modelfile.local
 # Verify exact hashes, local Ollama alias and PDF cache as described in REPRODUCIBILITY.md.
@@ -77,4 +84,4 @@ The 19 observed fields and class scores are retrieved from actual tools. TreeSHA
 - [Report artifact map](submission_docs/REPORT_ARTIFACT_MAP.md): every report page, table, figure and related source/result/log paths.
 - [Publication and access decisions](submission_docs/PUBLICATION_DECISIONS.md): author approval required; no secret, raw dataset, evaluator keys or archive dump to public Git.
 - [Knowledge sources](submission_docs/KNOWLEDGE_AND_DEPENDENCIES.md): passage IDs, primary-source URLs, external package evidence and licences.
-- Original report is six main pages plus references and appendices. The complete research archive preserves negative results and exact source hashes; access must be granted to assessors through an authorized route. All proposed public data/trace distributions are subject to approval. The author must select the code licence. No licence is automatically granted by this README.
+- Original report is six main pages plus references and appendices. The research archive preserves negative results and exact source hashes. The controlled assessor evidence package is shared separately with named assessors, subject to distribution approval; it includes offline evaluation keys that must never enter the agent runtime. The public repository is not a complete historical archive. All proposed public data/trace distributions are subject to approval. The author must select the code licence. No licence is automatically granted by this README.

@@ -1,6 +1,6 @@
 # Reproduction guide — three intentionally distinct procedures
 
-**Status:** local artifacts verified, external access pending author approval. Commands below are for assessors after receiving approved files. No refitting or new LLM evaluation was performed to prepare this package. Do not execute any historical training/evaluation command in the original permanent repository or research archive.
+**Status:** local artifacts verified. Public implementation and frozen RF release links are available; the separate historical evidence package requires controlled assessor access. Commands below are for assessors after receiving approved files. No refitting or new LLM evaluation was performed to prepare this package. Do not execute any historical training/evaluation command in the original permanent repository or research archive.
 
 ## A. Standalone local investigation (no full dataset, historical archive or Codex directory)
 Tested macOS arm64 Apple M2, 8 GiB unified memory; Python 3.12.3, Ollama 0.40.16, Tectonic. Other hardware/OS combinations and future dependency/registry availability are not independently verified. Install Python and the matching Ollama release from https://ollama.com/ and Tectonic from https://tectonic-typesetting.github.io/ . Use an installation directory of your choice. Start Ollama separately only if it is not already running. Run from the root of the obtained reviewed implementation repository:
@@ -8,8 +8,15 @@ Tested macOS arm64 Apple M2, 8 GiB unified memory; Python 3.12.3, Ollama 0.40.16
 ```sh
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-# Obtain the authorized release directory from Ronit; this is not a URL yet.
-.venv/bin/python setup-artifacts.py /path/to/authorized/release
+# Release page: https://github.com/Ronit-Grover/evidence-based-network-security-agent/releases/tag/v1.0.0
+# Download netslab-frozen-rf-v1.zip from the v1.0.0 release page first.
+RF_RELEASE_ZIP="$HOME/Downloads/netslab-frozen-rf-v1.zip"
+printf '%s  %s\n' '21f7a145f4f94a063559981caf6c4089ba8efb76640c97bef0b678f2b2ca0204' "$RF_RELEASE_ZIP" | shasum -a 256 -c -
+mkdir -p .local
+RF_RELEASE_DIR=$(mktemp -d "$PWD/.local/rf-release.XXXXXX")
+unzip -q "$RF_RELEASE_ZIP" -d "$RF_RELEASE_DIR"
+(cd "$RF_RELEASE_DIR" && shasum -a 256 -c SHA256SUMS.txt)
+.venv/bin/python setup-artifacts.py "$RF_RELEASE_DIR"
 shasum -a 256 part1_final/release/agent_inputs/detector.joblib
 shasum -a 256 -c round_c/freeze.sha256
 shasum -a 256 -c soc_report/presentation_final.sha256
@@ -90,7 +97,7 @@ python -B -m scripts.optimize_rf --csv /path/to/Network_Dataset.csv --out fresh_
 python -B -m rf_review.prepare /path/to/Network_Dataset.csv rf_review/cache
 # inspect rf_review/study.py, models.py, evaluate.py, select.py, diagnose.py; run ONLY in a disposable full archive as these write fixed paths.
 ```
-The original baseline command runs its historical split search before fitting. The exact reference helper intentionally uses locked split and config. Model methodology reproduction and metric equivalence **do not establish byte-identical serialization**. The exact serialized 39,521,386-byte RF must be obtained independently via trusted release asset or controlled assessor access.
+The original baseline command runs its historical split search before fitting. The exact reference helper intentionally uses locked split and config. Model methodology reproduction and metric equivalence **do not establish byte-identical serialization**. The exact serialized 39,521,386-byte RF is available as the trusted [v1.0.0 release asset](https://github.com/Ronit-Grover/evidence-based-network-security-agent/releases/tag/v1.0.0); verify its SHA-256 and internal manifest as above.
 
 ## C. Complete historical verification and replay (authorized archive)
 The permanent repository intentionally prunes several history files. Full read-only refit/replay uses the authorized complete workspace snapshot from archive (not the Codex workspace), exact CSV, frozen release and offline truth. Required: `artifacts/detector/{metadata.json,validation_cases.csv,test_cases.csv}`, `part1_final/release/{agent_inputs,evaluator_only,evidence}` including full CSVs/predictions/verification, source modules, and archived manifest paths. See `historical_archive_file_index.csv` for exact filenames and hashes. Do not pass evaluator data to the agent. Previous archived replay passed 536,499 validation/test rows, exact predictions and max difference 3.33e-16; no new replay was conducted now. The verifier requires existing model, does not export a model:
