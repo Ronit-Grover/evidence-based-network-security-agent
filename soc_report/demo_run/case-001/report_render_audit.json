@@ -1,0 +1,133 @@
+{
+  "trace_sha256": "23cce1bd6b7e45b61a721cffb098bfa1dfaa1f6202bbb9d37fbe2d098dc33596",
+  "assessment_validation": {
+    "valid": true,
+    "issues": [],
+    "all_tools": true,
+    "references": 19,
+    "resolved": 19,
+    "pairs": 9,
+    "aligned": 9,
+    "targets": 9
+  },
+  "displayed_detector": {
+    "scores": {
+      "benign": 0.027322345262279515,
+      "bruteforce": 0.0,
+      "ddos": 0.9442380826947591,
+      "dos": 0.026011556252876575,
+      "probe": 0.002428015790084756,
+      "web": 0.0
+    },
+    "prediction": "ddos",
+    "runner_up": "benign",
+    "margin": 0.9169157374324796,
+    "semantics": "uncalibrated RF class scores",
+    "id": "If914e45cacb64f/T2",
+    "model_id": "netslab-rf75-mf50-depth30-seed73-v1",
+    "sha256": "c3fa1568615e8f2616c200a601eb0bf04e7ba0296f810a6dfaf4eb38705add9a"
+  },
+  "observation_count": 19,
+  "attribution_count": 114,
+  "selected_cards": [
+    {
+      "target": "ddos",
+      "score": 0.9442380826947591,
+      "base": 0.18265459900784556,
+      "links": [
+        {
+          "feature": "src_bytes",
+          "observed": 289.0,
+          "observation_id": "If914e45cacb64f/T1/src_bytes",
+          "attribution_id": "If914e45cacb64f/T3/ddos/src_bytes",
+          "delta": 0.10326080664670333,
+          "comparison": "within p05 to p95 (benign median 1108, range 0 to 45000)"
+        },
+        {
+          "feature": "src_port",
+          "observed": 43286,
+          "observation_id": "If914e45cacb64f/T1/src_port",
+          "attribution_id": "If914e45cacb64f/T3/ddos/src_port",
+          "delta": 0.10319585973100091,
+          "comparison": "within p05 to p95 (benign median 41641, range 5524 to 59158)"
+        },
+        {
+          "feature": "dst_port",
+          "observed": 8080,
+          "observation_id": "If914e45cacb64f/T1/dst_port",
+          "attribution_id": "If914e45cacb64f/T3/ddos/dst_port",
+          "delta": -0.003767980249224821,
+          "comparison": "within p05 to p95 (benign median 80, range 53 to 8080)"
+        }
+      ],
+      "knowledge_id": "If914e45cacb64f/T4/ddos",
+      "passage_id": "K-DOS-1"
+    },
+    {
+      "target": "benign",
+      "score": 0.027322345262279515,
+      "base": 0.16643786647952633,
+      "links": [
+        {
+          "feature": "conn_state",
+          "observed": "SF",
+          "observation_id": "If914e45cacb64f/T1/conn_state",
+          "attribution_id": "If914e45cacb64f/T3/benign/conn_state",
+          "delta": 0.07565919103845717,
+          "comparison": "matches benign mode SF"
+        },
+        {
+          "feature": "http_status_error",
+          "observed": 0,
+          "observation_id": "If914e45cacb64f/T1/http_status_error",
+          "attribution_id": "If914e45cacb64f/T3/benign/http_status_error",
+          "delta": 0.048449269018868535,
+          "comparison": "within p05 to p95 (benign median 0, range 0 to 0)"
+        },
+        {
+          "feature": "src_ip_bytes",
+          "observed": 2607,
+          "observation_id": "If914e45cacb64f/T1/src_ip_bytes",
+          "attribution_id": "If914e45cacb64f/T3/benign/src_ip_bytes",
+          "delta": -0.050046567992967646,
+          "comparison": "within p05 to p95 (benign median 2956, range 72 to 450412)"
+        }
+      ],
+      "knowledge_id": "If914e45cacb64f/T4/benign",
+      "passage_id": "K-CONN-1"
+    },
+    {
+      "target": "dos",
+      "score": 0.026011556252876575,
+      "base": 0.18266625211806065,
+      "links": [
+        {
+          "feature": "src_bytes",
+          "observed": 289.0,
+          "observation_id": "If914e45cacb64f/T1/src_bytes",
+          "attribution_id": "If914e45cacb64f/T3/dos/src_bytes",
+          "delta": 0.03734961307084934,
+          "comparison": "within p05 to p95 (benign median 1108, range 0 to 45000)"
+        },
+        {
+          "feature": "src_ip_bytes",
+          "observed": 2607,
+          "observation_id": "If914e45cacb64f/T1/src_ip_bytes",
+          "attribution_id": "If914e45cacb64f/T3/dos/src_ip_bytes",
+          "delta": 0.019551278027769896,
+          "comparison": "within p05 to p95 (benign median 2956, range 72 to 450412)"
+        },
+        {
+          "feature": "conn_state",
+          "observed": "SF",
+          "observation_id": "If914e45cacb64f/T1/conn_state",
+          "attribution_id": "If914e45cacb64f/T3/dos/conn_state",
+          "delta": -0.08171499160105788,
+          "comparison": "matches benign mode SF"
+        }
+      ],
+      "knowledge_id": "If914e45cacb64f/T4/dos",
+      "passage_id": "K-DOS-1"
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+[
+  {
+    "name": "charset-normalizer",
+    "pinned_version": "3.5.3",
+    "installed": "3.5.3",
+    "license_expression": null,
+    "license_classifiers": [],
+    "license_text": "MIT",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "cloudpickle",
+    "pinned_version": "3.1.3",
+    "installed": "3.1.3",
+    "license_expression": "BSD-3-Clause",
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "contourpy",
+    "pinned_version": "1.4.0",
+    "installed": "1.4.0",
+    "license_expression": "BSD-3-Clause",
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "cycler",
+    "pinned_version": "0.12.1",
+    "installed": "0.12.1",
+    "license_expression": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "license_text": "Copyright (c) 2015, matplotlib project\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the follow",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "flatbuffers",
+    "pinned_version": "26.12.11",
+    "installed": "26.12.11",
+    "license_expression": null,
+    "license_classifiers": [],
+    "license_text": "Apache 2.0",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "fonttools",
+    "pinned_version": "4.69.1",
+    "installed": "4.69.1",
+    "license_expression": null,
+    "license_classifiers": [],
+    "license_text": "MIT",
+    "license_files": [
+      "LICENSE",
+      "LICENSE.external"
+    ]
+  },
+  {
+    "name": "joblib",
+    "pinned_version": "1.6.0",
+    "installed": "1.6.0",
+    "license_expression": "BSD-3-Clause",
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "name": "kiwisolver",
+    "pinned_version": "1.5.1",
+    "installed": "1.5.1",
+    "license_expression": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "license_text": "=========================\n The Kiwi licensing terms\n=========================\nKiwi is licensed under the terms of the Modified BSD License (also known as\nNew or Revised BSD), as fo",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "matplotlib",
+    "pinned_version": "3.11.2",
+    "installed": "3.11.2",
+    "license_expression": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: Python Software Foundation License"
+    ],
+    "license_text": "License agreement for matplotlib versions 1.3.0 and later\n =========================================================\n\n 1. This LICENSE AGREEMENT is between the Matplotlib Developme",
+    "license_files": []
+  },
+  {
+    "name": "narwhals",
+    "pinned_version": "2.31.0",
+    "installed": "2.31.0",
+    "license_expression": "MIT",
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "name": "networkx",
+    "pinned_version": "3.7",
+    "installed": "3.7",
+    "license_expression": "BSD-3-Clause",
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "name": "numpy",
+    "pinned_version": "2.5.5",
+    "installed": "2.5.5",
+    "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": [
+      "LICENSE.txt",
+      "numpy/_core/include/numpy/libdivide/LICENSE.txt",
+      "numpy/_core/src/common/pythoncapi-compat/COPYING",
+      "numpy/_core/src/highway/LICENSE",
+      "numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+      "numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+      "numpy/_core/src/umath/svml/LICENSE",
+      "numpy/fft/pocketfft/LICENSE.md",
+      "numpy/linalg/lapack_lite/LICENSE.txt",
+      "numpy/ma/LICENSE",
+      "numpy/random/LICENSE.md",
+      "numpy/random/src/distributions/LICENSE.md",
+      "numpy/random/src/mt19937/LICENSE.md",
+      "numpy/random/src/pcg64/LICENSE.md",
+      "numpy/random/src/philox/LICENSE.md",
+      "numpy/random/src/sfc64/LICENSE.md",
+      "numpy/random/src/splitmix64/LICENSE.md"
+    ]
+  },
+  {
+    "name": "onnxruntime",
+    "pinned_version": "1.32.0",
+    "installed": "1.32.0",
+    "license_expression": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "license_text": "MIT License",
+    "license_files": []
+  },
+  {
+    "name": "packaging",
+    "pinned_version": "26.4",
+    "installed": "26.4",
+    "license_expression": "Apache-2.0 OR BSD-2-Clause",
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": [
+      "LICENSE",
+      "LICENSE.APACHE",
+      "LICENSE.BSD"
+    ]
+  },
+  {
+    "name": "pandas",
+    "pinned_version": "3.1.2",
+    "installed": "3.1.2",
+    "license_expression": "BSD-3-Clause",
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": [
+      "LICENSE",
+      "LICENSES/BOTTLENECK_LICENCE",
+      "LICENSES/DATEUTIL_LICENSE",
+      "LICENSES/HAVEN_LICENSE",
+      "LICENSES/HAVEN_MIT",
+      "LICENSES/KLIB_LICENSE",
+      "LICENSES/MUSL_LICENSE",
+      "LICENSES/NUMPY_LICENSE",
+      "LICENSES/PACKAGING_LICENSE",
+      "LICENSES/PSF_LICENSE",
+      "LICENSES/PYPERCLIP_LICENSE",
+      "LICENSES/PYUPGRADE_LICENSE",
+      "LICENSES/SAS7BDAT_LICENSE",
+      "LICENSES/STATSBASE_JL_LICENSE",
+      "LICENSES/ULTRAJSON_LICENSE",
+      "LICENSES/XSIMD_LICENSE",
+      "subprojects/fast_float-8.2.10/LICENSE-APACHE",
+      "subprojects/fast_float-8.2.10/LICENSE-BOOST",
+      "subprojects/fast_float-8.2.10/LICENSE-MIT"
+    ]
+  },
+  {
+    "name": "pillow",
+    "pinned_version": "13.0.0",
+    "installed": "13.0.0",
+    "license_expression": "MIT-CMU",
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "protobuf",
+    "pinned_version": "7.37.0",
+    "installed": "7.37.0",
+    "license_expression": null,
+    "license_classifiers": [],
+    "license_text": "BSD-3-Clause",
+    "license_files": []
+  },
+  {
+    "name": "psutil",
+    "pinned_version": "7.2.2",
+    "installed": "7.2.2",
+    "license_expression": null,
+    "license_classifiers": [],
+    "license_text": "BSD-3-Clause",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "pymupdf",
+    "pinned_version": "2.2",
+    "installed": "2.2",
+    "license_expression": null,
+    "license_classifiers": [],
+    "license_text": "Dual Licensed - GNU AFFERO GPL 3.0 or Artifex Commercial License",
+    "license_files": []
+  },
+  {
+    "name": "pymupdf4llm",
+    "pinned_version": "2.2",
+    "installed": "2.2",
+    "license_expression": null,
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": []
+  },
+  {
+    "name": "pymupdf_layout",
+    "pinned_version": "2.2",
+    "installed": "2.2",
+    "license_expression": null,
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": []
+  },
+  {
+    "name": "pyparsing",
+    "pinned_version": "3.3.4",
+    "installed": "3.3.4",
+    "license_expression": "MIT",
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "pypdf",
+    "pinned_version": "7.4.1",
+    "installed": "7.4.1",
+    "license_expression": "BSD-3-Clause",
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "python-dateutil",
+    "pinned_version": "4.0.0",
+    "installed": "4.0.0",
+    "license_expression": "BSD-3-Clause",
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": [
+      "AUTHORS.md",
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "PyYAML",
+    "pinned_version": "6.0.5",
+    "installed": "6.0.5",
+    "license_expression": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "license_text": "MIT",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "reportlab",
+    "pinned_version": "5.1.3",
+    "installed": "5.1.3",
+    "license_expression": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "license_text": "BSD license (see license.txt for details), Copyright (c) 2000-2025, ReportLab Inc.",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "scikit-learn",
+    "pinned_version": "1.10.0",
+    "installed": "1.10.0",
+    "license_expression": "BSD-3-Clause",
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": [
+      "COPYING"
+    ]
+  },
+  {
+    "name": "scipy",
+    "pinned_version": "1.18.1",
+    "installed": "1.18.1",
+    "license_expression": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "license_text": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permit",
+    "license_files": []
+  },
+  {
+    "name": "shap",
+    "pinned_version": "0.54.1",
+    "installed": "0.54.1",
+    "license_expression": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "license_text": "MIT License",
+    "license_files": []
+  },
+  {
+    "name": "slicer",
+    "pinned_version": "0.0.8",
+    "installed": "0.0.8",
+    "license_expression": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "license_text": "",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "tabulate",
+    "pinned_version": "0.10.0",
+    "installed": "0.10.0",
+    "license_expression": "MIT",
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "threadpoolctl",
+    "pinned_version": "3.8.0",
+    "installed": "3.8.0",
+    "license_expression": "BSD-3-Clause",
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "tqdm",
+    "pinned_version": "4.70.2",
+    "installed": "4.70.2",
+    "license_expression": null,
+    "license_classifiers": [],
+    "license_text": "MPL-2.0 AND MIT",
+    "license_files": [
+      "LICENCE"
+    ]
+  },
+  {
+    "name": "truststore",
+    "pinned_version": "0.10.5",
+    "installed": "0.10.5",
+    "license_expression": "MIT",
+    "license_classifiers": [],
+    "license_text": "",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "tzdata",
+    "pinned_version": "2026.6",
+    "installed": "2026.6",
+    "license_expression": null,
+    "license_classifiers": [],
+    "license_text": "Apache-2.0",
+    "license_files": [
+      "LICENSE",
+      "licenses/LICENSE_APACHE"
+    ]
+  }
+]

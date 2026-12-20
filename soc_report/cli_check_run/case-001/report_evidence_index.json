@@ -1,0 +1,1409 @@
+{
+  "investigation_id": "Id9b415a8214946",
+  "records": {
+    "Id9b415a8214946/T1/src_port": {
+      "feature": "src_port",
+      "value": 63866,
+      "reference": {
+        "p05": 5524.0,
+        "median": 41641.0,
+        "p95": 59158.0
+      },
+      "id": "Id9b415a8214946/T1/src_port",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/dst_port": {
+      "feature": "dst_port",
+      "value": 80,
+      "reference": {
+        "p05": 53.0,
+        "median": 80.0,
+        "p95": 8080.0
+      },
+      "id": "Id9b415a8214946/T1/dst_port",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/duration": {
+      "feature": "duration",
+      "value": 5.640023,
+      "reference": {
+        "p05": 0.000112,
+        "median": 15.725039,
+        "p95": 124.7997848
+      },
+      "id": "Id9b415a8214946/T1/duration",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/src_bytes": {
+      "feature": "src_bytes",
+      "value": 9941.0,
+      "reference": {
+        "p05": 0.0,
+        "median": 1108.0,
+        "p95": 45000.0
+      },
+      "id": "Id9b415a8214946/T1/src_bytes",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/dst_bytes": {
+      "feature": "dst_bytes",
+      "value": 43954.0,
+      "reference": {
+        "p05": 0.0,
+        "median": 2334.0,
+        "p95": 9400470.0
+      },
+      "id": "Id9b415a8214946/T1/dst_bytes",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/missed_bytes": {
+      "feature": "missed_bytes",
+      "value": 0,
+      "reference": {
+        "p05": 0.0,
+        "median": 0.0,
+        "p95": 0.0
+      },
+      "id": "Id9b415a8214946/T1/missed_bytes",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/src_pkts": {
+      "feature": "src_pkts",
+      "value": 214,
+      "reference": {
+        "p05": 1.0,
+        "median": 22.0,
+        "p95": 3870.0
+      },
+      "id": "Id9b415a8214946/T1/src_pkts",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/src_ip_bytes": {
+      "feature": "src_ip_bytes",
+      "value": 31026,
+      "reference": {
+        "p05": 72.0,
+        "median": 2956.0,
+        "p95": 450412.0
+      },
+      "id": "Id9b415a8214946/T1/src_ip_bytes",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/dst_pkts": {
+      "feature": "dst_pkts",
+      "value": 210,
+      "reference": {
+        "p05": 0.0,
+        "median": 22.0,
+        "p95": 11243.199999999633
+      },
+      "id": "Id9b415a8214946/T1/dst_pkts",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/dst_ip_bytes": {
+      "feature": "dst_ip_bytes",
+      "value": 98844,
+      "reference": {
+        "p05": 0.0,
+        "median": 4075.0,
+        "p95": 14161853.199999582
+      },
+      "id": "Id9b415a8214946/T1/dst_ip_bytes",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/ip_proto": {
+      "feature": "ip_proto",
+      "value": 6,
+      "reference": {
+        "p05": 6.0,
+        "median": 6.0,
+        "p95": 17.0
+      },
+      "id": "Id9b415a8214946/T1/ip_proto",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/http_trans_depth": {
+      "feature": "http_trans_depth",
+      "value": 1,
+      "reference": {
+        "p05": 0.0,
+        "median": 0.0,
+        "p95": 152.0
+      },
+      "id": "Id9b415a8214946/T1/http_trans_depth",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/files_total_bytes": {
+      "feature": "files_total_bytes",
+      "value": 274.0,
+      "reference": {
+        "p05": 0.0,
+        "median": 0.0,
+        "p95": 126173.0
+      },
+      "id": "Id9b415a8214946/T1/files_total_bytes",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/is_GET_mthd": {
+      "feature": "is_GET_mthd",
+      "value": 1,
+      "reference": {
+        "p05": 0.0,
+        "median": 0.0,
+        "p95": 1.0
+      },
+      "id": "Id9b415a8214946/T1/is_GET_mthd",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/http_status_error": {
+      "feature": "http_status_error",
+      "value": 1,
+      "reference": {
+        "p05": 0.0,
+        "median": 0.0,
+        "p95": 0.0
+      },
+      "id": "Id9b415a8214946/T1/http_status_error",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/is_file_transfered": {
+      "feature": "is_file_transfered",
+      "value": 1,
+      "reference": {
+        "p05": 0.0,
+        "median": 0.0,
+        "p95": 1.0
+      },
+      "id": "Id9b415a8214946/T1/is_file_transfered",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/proto": {
+      "feature": "proto",
+      "value": "tcp",
+      "reference": {
+        "mode": "tcp"
+      },
+      "id": "Id9b415a8214946/T1/proto",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/service": {
+      "feature": "service",
+      "value": "http",
+      "reference": {
+        "mode": "http"
+      },
+      "id": "Id9b415a8214946/T1/service",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/conn_state": {
+      "feature": "conn_state",
+      "value": "SF",
+      "reference": {
+        "mode": "SF"
+      },
+      "id": "Id9b415a8214946/T1/conn_state",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T2": {
+      "scores": {
+        "benign": 0.03621031746031746,
+        "bruteforce": 0.015873015873015872,
+        "ddos": 0.0,
+        "dos": 0.0,
+        "probe": 0.024305555555555552,
+        "web": 0.923611111111111
+      },
+      "prediction": "web",
+      "runner_up": "benign",
+      "margin": 0.8874007936507936,
+      "semantics": "uncalibrated RF class scores",
+      "id": "Id9b415a8214946/T2",
+      "model_id": "netslab-rf75-mf50-depth30-seed73-v1",
+      "sha256": "c3fa1568615e8f2616c200a601eb0bf04e7ba0296f810a6dfaf4eb38705add9a"
+    },
+    "Id9b415a8214946/T3/web": {
+      "passage_id": "K-WEB-2",
+      "title": "OWASP: Cross Site Scripting",
+      "url": "https://community.owasp.org/attacks/xss/",
+      "text": "Cross-site scripting involves untrusted input executed in a browser context. HTTP status and byte counts alone cannot identify the script content or execution.",
+      "similarity": 0.5207641972617504,
+      "topic": "web",
+      "id": "Id9b415a8214946/T3/web",
+      "query": "web attack HTTP application sql injection cross site scripting"
+    },
+    "Id9b415a8214946/T3/benign": {
+      "passage_id": "K-CONN-1",
+      "title": "Zeek connection record (v6.2.1)",
+      "url": "https://docs.zeek.org/en/v6.2.1/scripts/base/protocols/conn/main.zeek.html",
+      "text": "SF denotes normal establishment and termination; S0 indicates an observed attempt without a response; REJ indicates a rejected attempt; RSTR indicates a reset from the responder. Connection state does not by itself identify malicious intent.",
+      "similarity": 0.35171881752430373,
+      "topic": "benign",
+      "id": "Id9b415a8214946/T3/benign",
+      "query": "benign normal tcp connection state ordinary traffic"
+    },
+    "Id9b415a8214946/T4/benign/src_port": {
+      "target": "benign",
+      "feature": "src_port",
+      "observed": 63866,
+      "delta": -0.01078922410239703,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/src_port": {
+      "target": "bruteforce",
+      "feature": "src_port",
+      "observed": 63866,
+      "delta": -0.01783597468490924,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/src_port": {
+      "target": "ddos",
+      "feature": "src_port",
+      "observed": 63866,
+      "delta": -0.013915185683090943,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/src_port": {
+      "target": "dos",
+      "feature": "src_port",
+      "observed": 63866,
+      "delta": 0.02323673367228679,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/src_port": {
+      "target": "probe",
+      "feature": "src_port",
+      "observed": 63866,
+      "delta": -0.015910424021628383,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/src_port": {
+      "target": "web",
+      "feature": "src_port",
+      "observed": 63866,
+      "delta": 0.03521407481974768,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/dst_port": {
+      "target": "benign",
+      "feature": "dst_port",
+      "observed": 80,
+      "delta": 0.010610445993483378,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/dst_port": {
+      "target": "bruteforce",
+      "feature": "dst_port",
+      "observed": 80,
+      "delta": -0.02024948620944443,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/dst_port": {
+      "target": "ddos",
+      "feature": "dst_port",
+      "observed": 80,
+      "delta": 0.03107451859098432,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/dst_port": {
+      "target": "dos",
+      "feature": "dst_port",
+      "observed": 80,
+      "delta": 0.007432505404421428,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/dst_port": {
+      "target": "probe",
+      "feature": "dst_port",
+      "observed": 80,
+      "delta": -0.03373444977126464,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/dst_port": {
+      "target": "web",
+      "feature": "dst_port",
+      "observed": 80,
+      "delta": 0.004866465991819647,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/duration": {
+      "target": "benign",
+      "feature": "duration",
+      "observed": 5.640023,
+      "delta": 0.0004145847215670841,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/duration": {
+      "target": "bruteforce",
+      "feature": "duration",
+      "observed": 5.640023,
+      "delta": -0.0028948424818725496,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/duration": {
+      "target": "ddos",
+      "feature": "duration",
+      "observed": 5.640023,
+      "delta": 0.0011971385775433245,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/duration": {
+      "target": "dos",
+      "feature": "duration",
+      "observed": 5.640023,
+      "delta": -0.006994856806895214,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/duration": {
+      "target": "probe",
+      "feature": "duration",
+      "observed": 5.640023,
+      "delta": -0.01042133953426601,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/duration": {
+      "target": "web",
+      "feature": "duration",
+      "observed": 5.640023,
+      "delta": 0.01869931552392335,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/src_bytes": {
+      "target": "benign",
+      "feature": "src_bytes",
+      "observed": 9941.0,
+      "delta": 0.012034462255725664,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/src_bytes": {
+      "target": "bruteforce",
+      "feature": "src_bytes",
+      "observed": 9941.0,
+      "delta": -0.004171719823315458,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/src_bytes": {
+      "target": "ddos",
+      "feature": "src_bytes",
+      "observed": 9941.0,
+      "delta": -0.011096043103473674,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/src_bytes": {
+      "target": "dos",
+      "feature": "src_bytes",
+      "observed": 9941.0,
+      "delta": 0.008603910736585422,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/src_bytes": {
+      "target": "probe",
+      "feature": "src_bytes",
+      "observed": 9941.0,
+      "delta": -0.016129410193541114,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/src_bytes": {
+      "target": "web",
+      "feature": "src_bytes",
+      "observed": 9941.0,
+      "delta": 0.010758800128019386,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/dst_bytes": {
+      "target": "benign",
+      "feature": "dst_bytes",
+      "observed": 43954.0,
+      "delta": 0.026559559204101493,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/dst_bytes": {
+      "target": "bruteforce",
+      "feature": "dst_bytes",
+      "observed": 43954.0,
+      "delta": 0.011732325171460929,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/dst_bytes": {
+      "target": "ddos",
+      "feature": "dst_bytes",
+      "observed": 43954.0,
+      "delta": -0.03748233875562133,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/dst_bytes": {
+      "target": "dos",
+      "feature": "dst_bytes",
+      "observed": 43954.0,
+      "delta": -0.047225474521693935,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/dst_bytes": {
+      "target": "probe",
+      "feature": "dst_bytes",
+      "observed": 43954.0,
+      "delta": -0.014569139393736802,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/dst_bytes": {
+      "target": "web",
+      "feature": "dst_bytes",
+      "observed": 43954.0,
+      "delta": 0.06098506829550304,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/missed_bytes": {
+      "target": "benign",
+      "feature": "missed_bytes",
+      "observed": 0,
+      "delta": 3.968117441504229e-09,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/missed_bytes": {
+      "target": "bruteforce",
+      "feature": "missed_bytes",
+      "observed": 0,
+      "delta": 1.2040405331426791e-08,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/missed_bytes": {
+      "target": "ddos",
+      "feature": "missed_bytes",
+      "observed": 0,
+      "delta": 2.274010401947484e-07,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/missed_bytes": {
+      "target": "dos",
+      "feature": "missed_bytes",
+      "observed": 0,
+      "delta": -2.5451636119982806e-07,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/missed_bytes": {
+      "target": "probe",
+      "feature": "missed_bytes",
+      "observed": 0,
+      "delta": 1.1106798232150262e-08,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/missed_bytes": {
+      "target": "web",
+      "feature": "missed_bytes",
+      "observed": 0,
+      "delta": 0.0,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/src_pkts": {
+      "target": "benign",
+      "feature": "src_pkts",
+      "observed": 214,
+      "delta": 0.0029061184834502,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/src_pkts": {
+      "target": "bruteforce",
+      "feature": "src_pkts",
+      "observed": 214,
+      "delta": 0.00012988587316879917,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/src_pkts": {
+      "target": "ddos",
+      "feature": "src_pkts",
+      "observed": 214,
+      "delta": 0.0010707154767875576,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/src_pkts": {
+      "target": "dos",
+      "feature": "src_pkts",
+      "observed": 214,
+      "delta": 0.005682570354027973,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/src_pkts": {
+      "target": "probe",
+      "feature": "src_pkts",
+      "observed": 214,
+      "delta": -0.0006782370197394797,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/src_pkts": {
+      "target": "web",
+      "feature": "src_pkts",
+      "observed": 214,
+      "delta": -0.009111053167695435,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/src_ip_bytes": {
+      "target": "benign",
+      "feature": "src_ip_bytes",
+      "observed": 31026,
+      "delta": 0.00997970381902601,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/src_ip_bytes": {
+      "target": "bruteforce",
+      "feature": "src_ip_bytes",
+      "observed": 31026,
+      "delta": -0.0004412159627818838,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/src_ip_bytes": {
+      "target": "ddos",
+      "feature": "src_ip_bytes",
+      "observed": 31026,
+      "delta": -0.010174551208210198,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/src_ip_bytes": {
+      "target": "dos",
+      "feature": "src_ip_bytes",
+      "observed": 31026,
+      "delta": 0.0072679312780926575,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/src_ip_bytes": {
+      "target": "probe",
+      "feature": "src_ip_bytes",
+      "observed": 31026,
+      "delta": -0.004556206684873387,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/src_ip_bytes": {
+      "target": "web",
+      "feature": "src_ip_bytes",
+      "observed": 31026,
+      "delta": -0.002075661241250913,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/dst_pkts": {
+      "target": "benign",
+      "feature": "dst_pkts",
+      "observed": 210,
+      "delta": 0.0032746035404702923,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/dst_pkts": {
+      "target": "bruteforce",
+      "feature": "dst_pkts",
+      "observed": 210,
+      "delta": -0.002327462456094775,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/dst_pkts": {
+      "target": "ddos",
+      "feature": "dst_pkts",
+      "observed": 210,
+      "delta": -0.0016864542377728815,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/dst_pkts": {
+      "target": "dos",
+      "feature": "dst_pkts",
+      "observed": 210,
+      "delta": 0.0020124154284571695,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/dst_pkts": {
+      "target": "probe",
+      "feature": "dst_pkts",
+      "observed": 210,
+      "delta": -0.0035707694431384683,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/dst_pkts": {
+      "target": "web",
+      "feature": "dst_pkts",
+      "observed": 210,
+      "delta": 0.002297667168078697,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/dst_ip_bytes": {
+      "target": "benign",
+      "feature": "dst_ip_bytes",
+      "observed": 98844,
+      "delta": 0.020788721167649175,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/dst_ip_bytes": {
+      "target": "bruteforce",
+      "feature": "dst_ip_bytes",
+      "observed": 98844,
+      "delta": -0.0005433005489235411,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/dst_ip_bytes": {
+      "target": "ddos",
+      "feature": "dst_ip_bytes",
+      "observed": 98844,
+      "delta": -0.009192836628725266,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/dst_ip_bytes": {
+      "target": "dos",
+      "feature": "dst_ip_bytes",
+      "observed": 98844,
+      "delta": 0.0005892170158277052,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/dst_ip_bytes": {
+      "target": "probe",
+      "feature": "dst_ip_bytes",
+      "observed": 98844,
+      "delta": 0.007990104962665681,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/dst_ip_bytes": {
+      "target": "web",
+      "feature": "dst_ip_bytes",
+      "observed": 98844,
+      "delta": -0.019631905968492024,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/ip_proto": {
+      "target": "benign",
+      "feature": "ip_proto",
+      "observed": 6,
+      "delta": 0.000900433262128779,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/ip_proto": {
+      "target": "bruteforce",
+      "feature": "ip_proto",
+      "observed": 6,
+      "delta": -0.00017004160643708095,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/ip_proto": {
+      "target": "ddos",
+      "feature": "ip_proto",
+      "observed": 6,
+      "delta": 0.0005470788480807835,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/ip_proto": {
+      "target": "dos",
+      "feature": "ip_proto",
+      "observed": 6,
+      "delta": -0.0017231818237750723,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/ip_proto": {
+      "target": "probe",
+      "feature": "ip_proto",
+      "observed": 6,
+      "delta": -0.00020909227543727991,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/ip_proto": {
+      "target": "web",
+      "feature": "ip_proto",
+      "observed": 6,
+      "delta": 0.0006548035954398434,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/http_trans_depth": {
+      "target": "benign",
+      "feature": "http_trans_depth",
+      "observed": 1,
+      "delta": -0.029463000729367944,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/http_trans_depth": {
+      "target": "bruteforce",
+      "feature": "http_trans_depth",
+      "observed": 1,
+      "delta": 0.006666522821097085,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/http_trans_depth": {
+      "target": "ddos",
+      "feature": "http_trans_depth",
+      "observed": 1,
+      "delta": -3.4568436932973565e-05,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/http_trans_depth": {
+      "target": "dos",
+      "feature": "http_trans_depth",
+      "observed": 1,
+      "delta": -0.0001200873943464274,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/http_trans_depth": {
+      "target": "probe",
+      "feature": "http_trans_depth",
+      "observed": 1,
+      "delta": 0.001775196740012144,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/http_trans_depth": {
+      "target": "web",
+      "feature": "http_trans_depth",
+      "observed": 1,
+      "delta": 0.021175936999537317,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/files_total_bytes": {
+      "target": "benign",
+      "feature": "files_total_bytes",
+      "observed": 274.0,
+      "delta": -0.019975758624440666,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/files_total_bytes": {
+      "target": "bruteforce",
+      "feature": "files_total_bytes",
+      "observed": 274.0,
+      "delta": -0.011388718845993968,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/files_total_bytes": {
+      "target": "ddos",
+      "feature": "files_total_bytes",
+      "observed": 274.0,
+      "delta": -0.00922261941344116,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/files_total_bytes": {
+      "target": "dos",
+      "feature": "files_total_bytes",
+      "observed": 274.0,
+      "delta": -0.015173811069646069,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/files_total_bytes": {
+      "target": "probe",
+      "feature": "files_total_bytes",
+      "observed": 274.0,
+      "delta": -0.005071991922066059,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/files_total_bytes": {
+      "target": "web",
+      "feature": "files_total_bytes",
+      "observed": 274.0,
+      "delta": 0.06083289987558925,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/is_GET_mthd": {
+      "target": "benign",
+      "feature": "is_GET_mthd",
+      "observed": 1,
+      "delta": -0.0045912832477162015,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/is_GET_mthd": {
+      "target": "bruteforce",
+      "feature": "is_GET_mthd",
+      "observed": 1,
+      "delta": -0.0014715404700240942,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/is_GET_mthd": {
+      "target": "ddos",
+      "feature": "is_GET_mthd",
+      "observed": 1,
+      "delta": -0.0007190915363589624,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/is_GET_mthd": {
+      "target": "dos",
+      "feature": "is_GET_mthd",
+      "observed": 1,
+      "delta": 0.0032905917612812657,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/is_GET_mthd": {
+      "target": "probe",
+      "feature": "is_GET_mthd",
+      "observed": 1,
+      "delta": -0.002541953716321568,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/is_GET_mthd": {
+      "target": "web",
+      "feature": "is_GET_mthd",
+      "observed": 1,
+      "delta": 0.006033277209139549,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/http_status_error": {
+      "target": "benign",
+      "feature": "http_status_error",
+      "observed": 1,
+      "delta": -0.21657381587693786,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/http_status_error": {
+      "target": "bruteforce",
+      "feature": "http_status_error",
+      "observed": 1,
+      "delta": -0.05208405110852943,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/http_status_error": {
+      "target": "ddos",
+      "feature": "http_status_error",
+      "observed": 1,
+      "delta": -0.042776532551567874,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/http_status_error": {
+      "target": "dos",
+      "feature": "http_status_error",
+      "observed": 1,
+      "delta": -0.06210402942766214,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/http_status_error": {
+      "target": "probe",
+      "feature": "http_status_error",
+      "observed": 1,
+      "delta": -0.019228986055609357,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/http_status_error": {
+      "target": "web",
+      "feature": "http_status_error",
+      "observed": 1,
+      "delta": 0.39276741502032164,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/is_file_transfered": {
+      "target": "benign",
+      "feature": "is_file_transfered",
+      "observed": 1,
+      "delta": 0.0072718896275017885,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/is_file_transfered": {
+      "target": "bruteforce",
+      "feature": "is_file_transfered",
+      "observed": 1,
+      "delta": -0.01521428708391449,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/is_file_transfered": {
+      "target": "ddos",
+      "feature": "is_file_transfered",
+      "observed": 1,
+      "delta": -0.005432629956192265,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/is_file_transfered": {
+      "target": "dos",
+      "feature": "is_file_transfered",
+      "observed": 1,
+      "delta": -0.010945088713850585,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/is_file_transfered": {
+      "target": "probe",
+      "feature": "is_file_transfered",
+      "observed": 1,
+      "delta": -0.0017135975511161244,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/is_file_transfered": {
+      "target": "web",
+      "feature": "is_file_transfered",
+      "observed": 1,
+      "delta": 0.02603371367757274,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/proto": {
+      "target": "benign",
+      "feature": "proto",
+      "observed": "tcp",
+      "delta": 0.004140242982141909,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/proto": {
+      "target": "bruteforce",
+      "feature": "proto",
+      "observed": "tcp",
+      "delta": -0.0003685389882440458,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/proto": {
+      "target": "ddos",
+      "feature": "proto",
+      "observed": "tcp",
+      "delta": 0.0009500615067395589,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/proto": {
+      "target": "dos",
+      "feature": "proto",
+      "observed": "tcp",
+      "delta": -0.0058395589592116996,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/proto": {
+      "target": "probe",
+      "feature": "proto",
+      "observed": "tcp",
+      "delta": 8.00387343962248e-05,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/proto": {
+      "target": "web",
+      "feature": "proto",
+      "observed": "tcp",
+      "delta": 0.001037754724177976,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/service": {
+      "target": "benign",
+      "feature": "service",
+      "observed": "http",
+      "delta": 0.01588066381557965,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/service": {
+      "target": "bruteforce",
+      "feature": "service",
+      "observed": "http",
+      "delta": 0.0018586579202851102,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/service": {
+      "target": "ddos",
+      "feature": "service",
+      "observed": "http",
+      "delta": -0.014556430313379254,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/service": {
+      "target": "dos",
+      "feature": "service",
+      "observed": "http",
+      "delta": -0.008735627506184455,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/service": {
+      "target": "probe",
+      "feature": "service",
+      "observed": "http",
+      "delta": -0.00416232666988029,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/service": {
+      "target": "web",
+      "feature": "service",
+      "observed": "http",
+      "delta": 0.009715062753578398,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/benign/conn_state": {
+      "target": "benign",
+      "feature": "conn_state",
+      "observed": "SF",
+      "delta": 0.03640410072071726,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/bruteforce/conn_state": {
+      "target": "bruteforce",
+      "feature": "conn_state",
+      "observed": "SF",
+      "delta": 0.021567641371333816,
+      "base": 0.10307915094575779
+    },
+    "Id9b415a8214946/T4/ddos/conn_state": {
+      "target": "ddos",
+      "feature": "conn_state",
+      "observed": "SF",
+      "delta": -0.061205057584249455,
+      "base": 0.18265459900784556
+    },
+    "Id9b415a8214946/T4/dos/conn_state": {
+      "target": "dos",
+      "feature": "conn_state",
+      "observed": "SF",
+      "delta": -0.08192015702941013,
+      "base": 0.18266625211806065
+    },
+    "Id9b415a8214946/T4/probe/conn_state": {
+      "target": "probe",
+      "feature": "conn_state",
+      "observed": "SF",
+      "delta": -0.035613280484503504,
+      "base": 0.18257140874880992
+    },
+    "Id9b415a8214946/T4/web/conn_state": {
+      "target": "web",
+      "feature": "conn_state",
+      "observed": "SF",
+      "delta": 0.12076675300610513,
+      "base": 0.18259072269999974
+    }
+  },
+  "observations": {
+    "src_port": {
+      "feature": "src_port",
+      "value": 63866,
+      "reference": {
+        "p05": 5524.0,
+        "median": 41641.0,
+        "p95": 59158.0
+      },
+      "id": "Id9b415a8214946/T1/src_port",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "dst_port": {
+      "feature": "dst_port",
+      "value": 80,
+      "reference": {
+        "p05": 53.0,
+        "median": 80.0,
+        "p95": 8080.0
+      },
+      "id": "Id9b415a8214946/T1/dst_port",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "duration": {
+      "feature": "duration",
+      "value": 5.640023,
+      "reference": {
+        "p05": 0.000112,
+        "median": 15.725039,
+        "p95": 124.7997848
+      },
+      "id": "Id9b415a8214946/T1/duration",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "src_bytes": {
+      "feature": "src_bytes",
+      "value": 9941.0,
+      "reference": {
+        "p05": 0.0,
+        "median": 1108.0,
+        "p95": 45000.0
+      },
+      "id": "Id9b415a8214946/T1/src_bytes",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "dst_bytes": {
+      "feature": "dst_bytes",
+      "value": 43954.0,
+      "reference": {
+        "p05": 0.0,
+        "median": 2334.0,
+        "p95": 9400470.0
+      },
+      "id": "Id9b415a8214946/T1/dst_bytes",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "missed_bytes": {
+      "feature": "missed_bytes",
+      "value": 0,
+      "reference": {
+        "p05": 0.0,
+        "median": 0.0,
+        "p95": 0.0
+      },
+      "id": "Id9b415a8214946/T1/missed_bytes",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "src_pkts": {
+      "feature": "src_pkts",
+      "value": 214,
+      "reference": {
+        "p05": 1.0,
+        "median": 22.0,
+        "p95": 3870.0
+      },
+      "id": "Id9b415a8214946/T1/src_pkts",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "src_ip_bytes": {
+      "feature": "src_ip_bytes",
+      "value": 31026,
+      "reference": {
+        "p05": 72.0,
+        "median": 2956.0,
+        "p95": 450412.0
+      },
+      "id": "Id9b415a8214946/T1/src_ip_bytes",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "dst_pkts": {
+      "feature": "dst_pkts",
+      "value": 210,
+      "reference": {
+        "p05": 0.0,
+        "median": 22.0,
+        "p95": 11243.199999999633
+      },
+      "id": "Id9b415a8214946/T1/dst_pkts",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "dst_ip_bytes": {
+      "feature": "dst_ip_bytes",
+      "value": 98844,
+      "reference": {
+        "p05": 0.0,
+        "median": 4075.0,
+        "p95": 14161853.199999582
+      },
+      "id": "Id9b415a8214946/T1/dst_ip_bytes",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "ip_proto": {
+      "feature": "ip_proto",
+      "value": 6,
+      "reference": {
+        "p05": 6.0,
+        "median": 6.0,
+        "p95": 17.0
+      },
+      "id": "Id9b415a8214946/T1/ip_proto",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "http_trans_depth": {
+      "feature": "http_trans_depth",
+      "value": 1,
+      "reference": {
+        "p05": 0.0,
+        "median": 0.0,
+        "p95": 152.0
+      },
+      "id": "Id9b415a8214946/T1/http_trans_depth",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "files_total_bytes": {
+      "feature": "files_total_bytes",
+      "value": 274.0,
+      "reference": {
+        "p05": 0.0,
+        "median": 0.0,
+        "p95": 126173.0
+      },
+      "id": "Id9b415a8214946/T1/files_total_bytes",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "is_GET_mthd": {
+      "feature": "is_GET_mthd",
+      "value": 1,
+      "reference": {
+        "p05": 0.0,
+        "median": 0.0,
+        "p95": 1.0
+      },
+      "id": "Id9b415a8214946/T1/is_GET_mthd",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "http_status_error": {
+      "feature": "http_status_error",
+      "value": 1,
+      "reference": {
+        "p05": 0.0,
+        "median": 0.0,
+        "p95": 0.0
+      },
+      "id": "Id9b415a8214946/T1/http_status_error",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "is_file_transfered": {
+      "feature": "is_file_transfered",
+      "value": 1,
+      "reference": {
+        "p05": 0.0,
+        "median": 0.0,
+        "p95": 1.0
+      },
+      "id": "Id9b415a8214946/T1/is_file_transfered",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "proto": {
+      "feature": "proto",
+      "value": "tcp",
+      "reference": {
+        "mode": "tcp"
+      },
+      "id": "Id9b415a8214946/T1/proto",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "service": {
+      "feature": "service",
+      "value": "http",
+      "reference": {
+        "mode": "http"
+      },
+      "id": "Id9b415a8214946/T1/service",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "conn_state": {
+      "feature": "conn_state",
+      "value": "SF",
+      "reference": {
+        "mode": "SF"
+      },
+      "id": "Id9b415a8214946/T1/conn_state",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    }
+  },
+  "original_inspection": {
+    "Id9b415a8214946/T1": {
+      "src_port": {
+        "value": 63866,
+        "benign_training_reference": {
+          "p05": 5524.0,
+          "median": 41641.0,
+          "p95": 59158.0
+        }
+      },
+      "dst_port": {
+        "value": 80,
+        "benign_training_reference": {
+          "p05": 53.0,
+          "median": 80.0,
+          "p95": 8080.0
+        }
+      },
+      "duration": {
+        "value": 5.640023,
+        "benign_training_reference": {
+          "p05": 0.000112,
+          "median": 15.725039,
+          "p95": 124.7997848
+        }
+      },
+      "src_bytes": {
+        "value": 9941.0,
+        "benign_training_reference": {
+          "p05": 0.0,
+          "median": 1108.0,
+          "p95": 45000.0
+        }
+      },
+      "dst_bytes": {
+        "value": 43954.0,
+        "benign_training_reference": {
+          "p05": 0.0,
+          "median": 2334.0,
+          "p95": 9400470.0
+        }
+      },
+      "missed_bytes": {
+        "value": 0,
+        "benign_training_reference": {
+          "p05": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      },
+      "src_pkts": {
+        "value": 214,
+        "benign_training_reference": {
+          "p05": 1.0,
+          "median": 22.0,
+          "p95": 3870.0
+        }
+      },
+      "src_ip_bytes": {
+        "value": 31026,
+        "benign_training_reference": {
+          "p05": 72.0,
+          "median": 2956.0,
+          "p95": 450412.0
+        }
+      },
+      "dst_pkts": {
+        "value": 210,
+        "benign_training_reference": {
+          "p05": 0.0,
+          "median": 22.0,
+          "p95": 11243.199999999633
+        }
+      },
+      "dst_ip_bytes": {
+        "value": 98844,
+        "benign_training_reference": {
+          "p05": 0.0,
+          "median": 4075.0,
+          "p95": 14161853.199999582
+        }
+      },
+      "ip_proto": {
+        "value": 6,
+        "benign_training_reference": {
+          "p05": 6.0,
+          "median": 6.0,
+          "p95": 17.0
+        }
+      },
+      "http_trans_depth": {
+        "value": 1,
+        "benign_training_reference": {
+          "p05": 0.0,
+          "median": 0.0,
+          "p95": 152.0
+        }
+      },
+      "files_total_bytes": {
+        "value": 274.0,
+        "benign_training_reference": {
+          "p05": 0.0,
+          "median": 0.0,
+          "p95": 126173.0
+        }
+      },
+      "is_GET_mthd": {
+        "value": 1,
+        "benign_training_reference": {
+          "p05": 0.0,
+          "median": 0.0,
+          "p95": 1.0
+        }
+      },
+      "http_status_error": {
+        "value": 1,
+        "benign_training_reference": {
+          "p05": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      },
+      "is_file_transfered": {
+        "value": 1,
+        "benign_training_reference": {
+          "p05": 0.0,
+          "median": 0.0,
+          "p95": 1.0
+        }
+      },
+      "proto": {
+        "value": "tcp",
+        "benign_training_reference": {
+          "mode": "tcp"
+        }
+      },
+      "service": {
+        "value": "http",
+        "benign_training_reference": {
+          "mode": "http"
+        }
+      },
+      "conn_state": {
+        "value": "SF",
+        "benign_training_reference": {
+          "mode": "SF"
+        }
+      }
+    }
+  },
+  "validation": {
+    "valid": true,
+    "issues": [],
+    "all_tools": true,
+    "references": 13,
+    "resolved": 13,
+    "pairs": 6,
+    "aligned": 6,
+    "targets": 6
+  },
+  "trace_sha256": "e85f049f3700468f998a76b0f5cd6606e7558551e0eb304e3d728421aa89a1df"
+}

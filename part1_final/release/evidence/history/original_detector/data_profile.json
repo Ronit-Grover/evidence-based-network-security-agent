@@ -1,0 +1,75 @@
+{
+  "file": "Network_Dataset.csv",
+  "sha256": "656ff0fe4a5b2a4234a6916d2a24e57ba96a1302fb01f5ea3d32aea3090420f9",
+  "rows": 1723817,
+  "columns": [
+    "uid",
+    "src_ip",
+    "src_port",
+    "dst_ip",
+    "dst_port",
+    "proto",
+    "service",
+    "duration",
+    "src_bytes",
+    "dst_bytes",
+    "conn_state",
+    "missed_bytes",
+    "history",
+    "src_pkts",
+    "src_ip_bytes",
+    "dst_pkts",
+    "dst_ip_bytes",
+    "ip_proto",
+    "http_trans_depth",
+    "attack_category",
+    "attack_type",
+    "files_total_bytes",
+    "is_GET_mthd",
+    "http_status_error",
+    "is_file_transfered",
+    "traffic_type"
+  ],
+  "model_numeric_features": [
+    "src_port",
+    "dst_port",
+    "duration",
+    "src_bytes",
+    "dst_bytes",
+    "missed_bytes",
+    "src_pkts",
+    "src_ip_bytes",
+    "dst_pkts",
+    "dst_ip_bytes",
+    "ip_proto",
+    "http_trans_depth",
+    "files_total_bytes",
+    "is_GET_mthd",
+    "http_status_error",
+    "is_file_transfered"
+  ],
+  "model_categorical_features": [
+    "proto",
+    "service",
+    "conn_state"
+  ],
+  "missing_empty_counts": {},
+  "placeholder_dash_counts": {
+    "service": 1162112,
+    "history": 4390
+  },
+  "categorical_unique_counts": {
+    "proto": 4,
+    "service": 15,
+    "conn_state": 13
+  },
+  "class_counts": {
+    "ddos": 420282,
+    "bruteforce": 28566,
+    "probe": 183293,
+    "web": 288304,
+    "dos": 632507,
+    "benign": 170865
+  },
+  "note": "Zeek '-' denotes unavailable service for many rows and is an explicit category unless remapped. Empty history is excluded from model inputs."
+}

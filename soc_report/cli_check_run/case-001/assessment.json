@@ -1,0 +1,236 @@
+{
+  "investigation_id": "Id9b415a8214946",
+  "case_id": "flow-94a92ba9d9abafa1f0082834",
+  "status": "accepted",
+  "decision": "attack",
+  "suspected_class": "web",
+  "detector": {
+    "scores": {
+      "benign": 0.03621031746031746,
+      "bruteforce": 0.015873015873015872,
+      "ddos": 0.0,
+      "dos": 0.0,
+      "probe": 0.024305555555555552,
+      "web": 0.923611111111111
+    },
+    "prediction": "web",
+    "runner_up": "benign",
+    "margin": 0.8874007936507936,
+    "semantics": "uncalibrated RF class scores",
+    "id": "Id9b415a8214946/T2",
+    "model_id": "netslab-rf75-mf50-depth30-seed73-v1",
+    "sha256": "c3fa1568615e8f2616c200a601eb0bf04e7ba0296f810a6dfaf4eb38705add9a"
+  },
+  "incident_certainty": "Unconfirmed. Flow-family classification alone cannot establish an incident.",
+  "severity": "medium triage priority, impact unknown",
+  "limitation": "HTTP fields describe a transaction. They cannot reveal an exploit string or its execution.",
+  "alternative": "Ordinary browser activity and application errors remain plausible.",
+  "recommendation": "Review application logs and authorized request evidence before escalation.",
+  "cards": [
+    {
+      "target": "web",
+      "score": 0.923611111111111,
+      "base": 0.18259072269999974,
+      "links": [
+        {
+          "feature": "http_status_error",
+          "observed": 1,
+          "observation_id": "Id9b415a8214946/T1/http_status_error",
+          "attribution_id": "Id9b415a8214946/T4/web/http_status_error",
+          "delta": 0.39276741502032164,
+          "comparison": "above p95 (benign median 0, range 0 to 0)"
+        },
+        {
+          "feature": "conn_state",
+          "observed": "SF",
+          "observation_id": "Id9b415a8214946/T1/conn_state",
+          "attribution_id": "Id9b415a8214946/T4/web/conn_state",
+          "delta": 0.12076675300610513,
+          "comparison": "matches benign mode SF"
+        },
+        {
+          "feature": "dst_ip_bytes",
+          "observed": 98844,
+          "observation_id": "Id9b415a8214946/T1/dst_ip_bytes",
+          "attribution_id": "Id9b415a8214946/T4/web/dst_ip_bytes",
+          "delta": -0.019631905968492024,
+          "comparison": "within p05 to p95 (benign median 4075, range 0 to 1.41619e+07)"
+        }
+      ],
+      "knowledge_id": "Id9b415a8214946/T3/web",
+      "passage_id": "K-WEB-2"
+    },
+    {
+      "target": "benign",
+      "score": 0.03621031746031746,
+      "base": 0.16643786647952633,
+      "links": [
+        {
+          "feature": "conn_state",
+          "observed": "SF",
+          "observation_id": "Id9b415a8214946/T1/conn_state",
+          "attribution_id": "Id9b415a8214946/T4/benign/conn_state",
+          "delta": 0.03640410072071726,
+          "comparison": "matches benign mode SF"
+        },
+        {
+          "feature": "dst_bytes",
+          "observed": 43954.0,
+          "observation_id": "Id9b415a8214946/T1/dst_bytes",
+          "attribution_id": "Id9b415a8214946/T4/benign/dst_bytes",
+          "delta": 0.026559559204101493,
+          "comparison": "within p05 to p95 (benign median 2334, range 0 to 9.40047e+06)"
+        },
+        {
+          "feature": "http_status_error",
+          "observed": 1,
+          "observation_id": "Id9b415a8214946/T1/http_status_error",
+          "attribution_id": "Id9b415a8214946/T4/benign/http_status_error",
+          "delta": -0.21657381587693786,
+          "comparison": "above p95 (benign median 0, range 0 to 0)"
+        }
+      ],
+      "knowledge_id": "Id9b415a8214946/T3/benign",
+      "passage_id": "K-CONN-1"
+    }
+  ],
+  "evidence": {
+    "Id9b415a8214946/T1/conn_state": {
+      "feature": "conn_state",
+      "value": "SF",
+      "reference": {
+        "mode": "SF"
+      },
+      "id": "Id9b415a8214946/T1/conn_state",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/dst_bytes": {
+      "feature": "dst_bytes",
+      "value": 43954.0,
+      "reference": {
+        "p05": 0.0,
+        "median": 2334.0,
+        "p95": 9400470.0
+      },
+      "id": "Id9b415a8214946/T1/dst_bytes",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/dst_ip_bytes": {
+      "feature": "dst_ip_bytes",
+      "value": 98844,
+      "reference": {
+        "p05": 0.0,
+        "median": 4075.0,
+        "p95": 14161853.199999582
+      },
+      "id": "Id9b415a8214946/T1/dst_ip_bytes",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T1/http_status_error": {
+      "feature": "http_status_error",
+      "value": 1,
+      "reference": {
+        "p05": 0.0,
+        "median": 0.0,
+        "p95": 0.0
+      },
+      "id": "Id9b415a8214946/T1/http_status_error",
+      "record_id": "flow-94a92ba9d9abafa1f0082834"
+    },
+    "Id9b415a8214946/T2": {
+      "scores": {
+        "benign": 0.03621031746031746,
+        "bruteforce": 0.015873015873015872,
+        "ddos": 0.0,
+        "dos": 0.0,
+        "probe": 0.024305555555555552,
+        "web": 0.923611111111111
+      },
+      "prediction": "web",
+      "runner_up": "benign",
+      "margin": 0.8874007936507936,
+      "semantics": "uncalibrated RF class scores",
+      "id": "Id9b415a8214946/T2",
+      "model_id": "netslab-rf75-mf50-depth30-seed73-v1",
+      "sha256": "c3fa1568615e8f2616c200a601eb0bf04e7ba0296f810a6dfaf4eb38705add9a"
+    },
+    "Id9b415a8214946/T3/benign": {
+      "passage_id": "K-CONN-1",
+      "title": "Zeek connection record (v6.2.1)",
+      "url": "https://docs.zeek.org/en/v6.2.1/scripts/base/protocols/conn/main.zeek.html",
+      "text": "SF denotes normal establishment and termination; S0 indicates an observed attempt without a response; REJ indicates a rejected attempt; RSTR indicates a reset from the responder. Connection state does not by itself identify malicious intent.",
+      "similarity": 0.35171881752430373,
+      "topic": "benign",
+      "id": "Id9b415a8214946/T3/benign",
+      "query": "benign normal tcp connection state ordinary traffic"
+    },
+    "Id9b415a8214946/T3/web": {
+      "passage_id": "K-WEB-2",
+      "title": "OWASP: Cross Site Scripting",
+      "url": "https://community.owasp.org/attacks/xss/",
+      "text": "Cross-site scripting involves untrusted input executed in a browser context. HTTP status and byte counts alone cannot identify the script content or execution.",
+      "similarity": 0.5207641972617504,
+      "topic": "web",
+      "id": "Id9b415a8214946/T3/web",
+      "query": "web attack HTTP application sql injection cross site scripting"
+    },
+    "Id9b415a8214946/T4/benign/conn_state": {
+      "target": "benign",
+      "feature": "conn_state",
+      "observed": "SF",
+      "delta": 0.03640410072071726,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/benign/dst_bytes": {
+      "target": "benign",
+      "feature": "dst_bytes",
+      "observed": 43954.0,
+      "delta": 0.026559559204101493,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/benign/http_status_error": {
+      "target": "benign",
+      "feature": "http_status_error",
+      "observed": 1,
+      "delta": -0.21657381587693786,
+      "base": 0.16643786647952633
+    },
+    "Id9b415a8214946/T4/web/conn_state": {
+      "target": "web",
+      "feature": "conn_state",
+      "observed": "SF",
+      "delta": 0.12076675300610513,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/web/dst_ip_bytes": {
+      "target": "web",
+      "feature": "dst_ip_bytes",
+      "observed": 98844,
+      "delta": -0.019631905968492024,
+      "base": 0.18259072269999974
+    },
+    "Id9b415a8214946/T4/web/http_status_error": {
+      "target": "web",
+      "feature": "http_status_error",
+      "observed": 1,
+      "delta": 0.39276741502032164,
+      "base": 0.18259072269999974
+    }
+  },
+  "override_feature": null,
+  "override": false,
+  "model": "netslab-qwen3-4b:latest",
+  "uncertainty_flags": [],
+  "validation": {
+    "valid": true,
+    "issues": [],
+    "all_tools": true,
+    "references": 13,
+    "resolved": 13,
+    "pairs": 6,
+    "aligned": 6,
+    "targets": 6
+  },
+  "configuration": "bound",
+  "all_tools": true
+}

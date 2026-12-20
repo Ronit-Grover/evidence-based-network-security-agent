@@ -1,0 +1,224 @@
+{
+  "validation": {
+    "name": "rf75_more_features",
+    "rows": 226511,
+    "accuracy": 0.9694054593375157,
+    "macro_f1": 0.8565543163984292,
+    "macro_precision": 0.8473996496795057,
+    "macro_recall": 0.8681382558149696,
+    "per_class": {
+      "benign": {
+        "precision": 0.7997124529971246,
+        "recall": 0.9217335882727852,
+        "f1-score": 0.8563984129803991,
+        "support": 15690.0
+      },
+      "bruteforce": {
+        "precision": 0.33702268954067516,
+        "recall": 0.39960629921259844,
+        "f1-score": 0.36565595917142,
+        "support": 1524.0
+      },
+      "ddos": {
+        "precision": 0.9647954329210275,
+        "recall": 0.9504724748562309,
+        "f1-score": 0.9575803981623278,
+        "support": 39473.0
+      },
+      "dos": {
+        "precision": 0.9874360565912544,
+        "recall": 0.959965042240626,
+        "f1-score": 0.973506789478682,
+        "support": 48058.0
+      },
+      "probe": {
+        "precision": 0.9959177502267916,
+        "recall": 0.9813400871540839,
+        "f1-score": 0.988575180564675,
+        "support": 26849.0
+      },
+      "web": {
+        "precision": 0.9995135158001608,
+        "recall": 0.995712043153492,
+        "f1-score": 0.9976091580330707,
+        "support": 94917.0
+      }
+    },
+    "confusion_labels": [
+      "benign",
+      "bruteforce",
+      "ddos",
+      "dos",
+      "probe",
+      "web"
+    ],
+    "confusion_matrix": [
+      [
+        14462,
+        347,
+        668,
+        159,
+        46,
+        8
+      ],
+      [
+        894,
+        609,
+        8,
+        2,
+        4,
+        7
+      ],
+      [
+        1265,
+        317,
+        37518,
+        323,
+        30,
+        20
+      ],
+      [
+        1102,
+        331,
+        453,
+        46134,
+        28,
+        10
+      ],
+      [
+        121,
+        69,
+        217,
+        93,
+        26348,
+        1
+      ],
+      [
+        240,
+        134,
+        23,
+        10,
+        0,
+        94510
+      ]
+    ],
+    "benign_false_positive_rate": 0.07826641172721482,
+    "inference_s": 0.465,
+    "refit_max_score_delta": 3.3306690738754696e-16,
+    "historical_score_max_delta": null,
+    "historical_labels_verified": false,
+    "blind_csv_score_max_delta": 2.220446049250313e-16,
+    "evaluation_status": "model_selection_validation"
+  },
+  "test": {
+    "name": "rf75_more_features",
+    "rows": 309988,
+    "accuracy": 0.9464140547376028,
+    "macro_f1": 0.7906501640889413,
+    "macro_precision": 0.7793717538932509,
+    "macro_recall": 0.8077001673678118,
+    "per_class": {
+      "benign": {
+        "precision": 0.6114685314685314,
+        "recall": 0.7460750853242321,
+        "f1-score": 0.6720983858570331,
+        "support": 8790.0
+      },
+      "bruteforce": {
+        "precision": 0.18765849535080303,
+        "recall": 0.26261829652996843,
+        "f1-score": 0.21889893179950698,
+        "support": 2536.0
+      },
+      "ddos": {
+        "precision": 0.9232191408374116,
+        "recall": 0.9804290079060929,
+        "f1-score": 0.9509644173778439,
+        "support": 95243.0
+      },
+      "dos": {
+        "precision": 0.9909305714730393,
+        "recall": 0.8776331123670129,
+        "f1-score": 0.9308470341179441,
+        "support": 79801.0
+      },
+      "probe": {
+        "precision": 0.9635404571542315,
+        "recall": 0.9836754047280363,
+        "f1-score": 0.9735038294591831,
+        "support": 29526.0
+      },
+      "web": {
+        "precision": 0.9994133270754888,
+        "recall": 0.9957700973515283,
+        "f1-score": 0.9975883859221363,
+        "support": 94092.0
+      }
+    },
+    "confusion_labels": [
+      "benign",
+      "bruteforce",
+      "ddos",
+      "dos",
+      "probe",
+      "web"
+    ],
+    "confusion_matrix": [
+      [
+        6558,
+        2056,
+        41,
+        65,
+        55,
+        15
+      ],
+      [
+        449,
+        666,
+        308,
+        84,
+        1020,
+        9
+      ],
+      [
+        1174,
+        330,
+        93379,
+        337,
+        3,
+        20
+      ],
+      [
+        2080,
+        305,
+        7356,
+        70036,
+        17,
+        7
+      ],
+      [
+        271,
+        141,
+        26,
+        40,
+        29044,
+        4
+      ],
+      [
+        193,
+        51,
+        35,
+        115,
+        4,
+        93694
+      ]
+    ],
+    "benign_false_positive_rate": 0.25392491467576794,
+    "inference_s": 0.742,
+    "refit_max_score_delta": 3.3306690738754696e-16,
+    "historical_score_max_delta": 3.3306690738754696e-16,
+    "historical_labels_verified": true,
+    "blind_csv_score_max_delta": 3.3306690738754696e-16,
+    "evaluation_status": "previously_inspected_test_exploratory"
+  }
+}

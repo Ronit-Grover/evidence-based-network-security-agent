@@ -1,0 +1,227 @@
+{
+  "source": "All benign rows of frozen training partition before RF class sampling",
+  "rows": 62237,
+  "numeric": {
+    "src_port": {
+      "count": 62237,
+      "missing": 0,
+      "p05": 5524.0,
+      "p25": 5524.0,
+      "median": 41641.0,
+      "p75": 53588.0,
+      "p95": 59158.0,
+      "min": 0.0,
+      "max": 65520.0
+    },
+    "dst_port": {
+      "count": 62237,
+      "missing": 0,
+      "p05": 53.0,
+      "p25": 53.0,
+      "median": 80.0,
+      "p75": 443.0,
+      "p95": 8080.0,
+      "min": 0.0,
+      "max": 62090.0
+    },
+    "duration": {
+      "count": 62237,
+      "missing": 0,
+      "p05": 0.000112,
+      "p25": 0.052147,
+      "median": 15.725039,
+      "p75": 16.51726,
+      "p95": 124.7997848,
+      "min": 0.0,
+      "max": 2040.514658
+    },
+    "src_bytes": {
+      "count": 62237,
+      "missing": 0,
+      "p05": 0.0,
+      "p25": 80.0,
+      "median": 1108.0,
+      "p75": 45000.0,
+      "p95": 45000.0,
+      "min": 0.0,
+      "max": 2042613732.0
+    },
+    "dst_bytes": {
+      "count": 62237,
+      "missing": 0,
+      "p05": 0.0,
+      "p25": 143.0,
+      "median": 2334.0,
+      "p75": 1417569.0,
+      "p95": 9400470.0,
+      "min": 0.0,
+      "max": 1129107498.0
+    },
+    "missed_bytes": {
+      "count": 62237,
+      "missing": 0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "src_pkts": {
+      "count": 62237,
+      "missing": 0,
+      "p05": 1.0,
+      "p25": 2.0,
+      "median": 22.0,
+      "p75": 410.0,
+      "p95": 3870.0,
+      "min": 0.0,
+      "max": 1728724.0
+    },
+    "src_ip_bytes": {
+      "count": 62237,
+      "missing": 0,
+      "p05": 72.0,
+      "p25": 149.0,
+      "median": 2956.0,
+      "p75": 61484.0,
+      "p95": 450412.0,
+      "min": 0.0,
+      "max": 2091018004.0
+    },
+    "dst_pkts": {
+      "count": 62237,
+      "missing": 0,
+      "p05": 0.0,
+      "p25": 2.0,
+      "median": 22.0,
+      "p75": 851.0,
+      "p95": 11243.199999999633,
+      "min": 0.0,
+      "max": 1113648.0
+    },
+    "dst_ip_bytes": {
+      "count": 62237,
+      "missing": 0,
+      "p05": 0.0,
+      "p25": 301.0,
+      "median": 4075.0,
+      "p75": 1453769.0,
+      "p95": 14161853.199999582,
+      "min": 0.0,
+      "max": 1160289642.0
+    },
+    "ip_proto": {
+      "count": 62237,
+      "missing": 0,
+      "p05": 6.0,
+      "p25": 6.0,
+      "median": 6.0,
+      "p75": 17.0,
+      "p95": 17.0,
+      "min": 1.0,
+      "max": 132.0
+    },
+    "http_trans_depth": {
+      "count": 62237,
+      "missing": 0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 41.0,
+      "p95": 152.0,
+      "min": 0.0,
+      "max": 180.0
+    },
+    "files_total_bytes": {
+      "count": 62237,
+      "missing": 0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 7255.0,
+      "p95": 126173.0,
+      "min": 0.0,
+      "max": 2875241184.0
+    },
+    "is_GET_mthd": {
+      "count": 62237,
+      "missing": 0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 1.0,
+      "p95": 1.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "http_status_error": {
+      "count": 62237,
+      "missing": 0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "is_file_transfered": {
+      "count": 62237,
+      "missing": 0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 1.0,
+      "p95": 1.0,
+      "min": 0.0,
+      "max": 1.0
+    }
+  },
+  "categorical": {
+    "proto": {
+      "mode": "tcp",
+      "counts": {
+        "tcp": 43671,
+        "udp": 18264,
+        "icmp": 263,
+        "unknown_transport": 39
+      },
+      "missing": 0
+    },
+    "service": {
+      "mode": "http",
+      "counts": {
+        "http": 25798,
+        "dns": 18647,
+        "-": 10711,
+        "ssl": 6053,
+        "quic,ssl": 745,
+        "ntp": 211,
+        "dhcp": 63,
+        "gtpv1": 8,
+        "ssh": 1
+      },
+      "missing": 0
+    },
+    "conn_state": {
+      "mode": "SF",
+      "counts": {
+        "SF": 52630,
+        "S0": 3849,
+        "S1": 2729,
+        "RSTO": 1218,
+        "OTH": 806,
+        "RSTR": 648,
+        "S3": 145,
+        "SHR": 77,
+        "SH": 52,
+        "S2": 44,
+        "RSTRH": 26,
+        "REJ": 13
+      },
+      "missing": 0
+    }
+  }
+}

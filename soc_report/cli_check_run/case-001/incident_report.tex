@@ -1,0 +1,195 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[letterpaper,top=.76in,bottom=.72in,left=.68in,right=.68in]{geometry}
+\usepackage{booktabs,xcolor}
+\definecolor{navy}{HTML}{19334F}
+\definecolor{blue}{HTML}{315D80}
+\definecolor{muted}{HTML}{526170}
+\definecolor{pale}{HTML}{EDF3F7}
+\definecolor{warm}{HTML}{9C5438}
+\definecolor{line}{HTML}{CBD5DE}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.16}
+\raggedright
+\sloppy
+\makeatletter
+\def\ps@soc{\def\@oddhead{\small\sffamily\color{navy}NETWORK SECURITY INVESTIGATION\hfill CASE REPORT}\def\@oddfoot{\small\sffamily\color{muted}LOCAL EVIDENCE-BASED ANALYSIS\hfill\thepage}\let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{soc}
+\newcommand{\sectiontitle}[1]{\par\vspace{5pt}{\sffamily\bfseries\large\color{navy}#1\par}\vspace{2pt}{\color{line}\hrule}\vspace{4pt}}
+\newcommand{\subhead}[1]{\par\vspace{4pt}{\sffamily\bfseries\color{navy}#1\par}}
+\newcommand{\banner}[1]{\par\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\sffamily\color{navy}#1}}\par}
+\begin{document}
+{\sffamily\bfseries\Huge\color{navy} Incident investigation\par}
+Single network flow  /\allowbreak{}  Local security triage\par
+{\small
+\begin{tabular}{@{}p{3.3in}p{3.3in}@{}}
+\toprule
+Case ID & Investigation ID\\
+\midrule
+flow-94a92ba9d9abafa1f0082834 & Id9b415a8214946\\
+\bottomrule
+\end{tabular}\par
+
+}
+\banner{Web attack  /\allowbreak{}  Completed; incident unconfirmed  /\allowbreak{}  medium triage priority, impact unknown}
+\sectiontitle{Executive assessment}
+\subhead{What happened}
+One recorded Transmission Control Protocol (TCP) flow from port 63866 to port 80 lasted 5.640023 seconds. It carried 214 source and 210 destination packets, with 9941 and 43954 payload bytes, respectively. These are single-flow totals. [T1]\par
+The agent selected Web attack as the suspected traffic family.\par
+\subhead{Why it was flagged}
+Leading reviewed feature: Hypertext Transfer Protocol (HTTP) error flag = 1 (error recorded) (above the benign training range). It raises the Web attack model score by 0.393 score units. Recorded HTTP error indicator; does not identify an exploit. [T1/\allowbreak{}http\_status\_error; T4/\allowbreak{}web/\allowbreak{}http\_status\_error]\par
+The agent retained the detector-leading family after reviewing alternatives.\par
+\subhead{Why the incident remains unconfirmed}
+Reviewed reference differences: HTTP error flag above the benign training range. These do not confirm an attack.\par
+HTTP fields describe a transaction. They cannot reveal an exploit string or its execution. Ordinary browser activity and application errors remain plausible.\par
+\subhead{Recommended next action}
+Review application logs and authorized request evidence before escalation.\par
+\sectiontitle{Intrusion detection}
+Random Forest (RF) prediction: Web attack. Runner-up: Benign. Score margin: 0.887 (88.7 percentage points). [T2]\par
+{\small\begin{tabular}{@{}p{1.45in}p{3.55in}r@{}}\toprule Traffic family & Relative score (0--1) & Score\\\midrule
+Web attack & {\color{blue}\rule{3.140278in}{8pt}} & 0.924\\
+Benign & {\color{blue}\rule{0.123115in}{8pt}} & 0.036\\
+Probe /\allowbreak{} scanning & {\color{blue}\rule{0.082639in}{8pt}} & 0.024\\
+Brute force & {\color{blue}\rule{0.053968in}{8pt}} & 0.016\\
+DDoS & {\color{blue}\rule{0.000000in}{8pt}} & 0.000\\
+DoS & {\color{blue}\rule{0.000000in}{8pt}} & 0.000\\
+\bottomrule\end{tabular}}\par
+Scores are rounded, uncalibrated outputs on a 0-1 scale, not attack probabilities or impact estimates. DoS = denial of service; DDoS = distributed DoS. Full precision is in the technical audit.\par
+\newpage
+\sectiontitle{Traffic inspection and model explanation}
+TreeSHAP (SHapley Additive exPlanations) attributes the detector score to observed features; it does not prove the attack mechanism.\par
+Explained class: Web attack. Baseline: 0.18259072; final RF score: 0.92361111. Grouped attribution sum: +0.7410204. Additivity residual: +3.996803e-15.\par
+{\small\begin{tabular}{@{}p{1.6in}p{1.3in}p{2.2in}r@{}}\toprule Feature & Observed & Opposes \quad \rule{.4pt}{8pt} \quad Supports & Signed SHAP\\\midrule
+HTTP error flag & 1 & \makebox[1in]{}\textcolor{muted}{\rule{.4pt}{8pt}}{\color{blue}\rule{0.96000in}{8pt}} & +0.3927674\\
+Connection state & SF & \makebox[1in]{}\textcolor{muted}{\rule{.4pt}{8pt}}{\color{blue}\rule{0.29518in}{8pt}} & +0.1207668\\
+Destination IP bytes & 98844 & \makebox[1in][r]{\color{warm}\rule{0.04798in}{8pt}}\textcolor{muted}{\rule{.4pt}{8pt}} & -0.01963191\\
+\bottomrule\end{tabular}}\par
+Signed contributions in score units; bars share a scale. Positive raises and negative lowers this class score. The full sum includes all grouped features, not only the chart.\par
+\subhead{Observed flow register}
+Benign training reference: 5th percentile (p05) /\allowbreak{} median /\allowbreak{} 95th percentile (p95), or mode (most common category). Ranges are descriptive, not anomaly thresholds. Internet Protocol (IP) numbers identify protocols, not ordered quantities: 6 = TCP, 17 = UDP (User Datagram Protocol). Saved code percentiles are retained for reproducibility. HTTP = Hypertext Transfer Protocol.\par
+{\footnotesize\renewcommand{\arraystretch}{1.0}
+\begin{tabular}{@{}p{1.5in}p{0.82in}p{1.72in}p{1.08in}p{1.43in}@{}}
+\toprule
+Feature [unit] & Observed & Benign reference & Relation & SHAP (full precision)\\
+\midrule
+Source port\newline {\color{muted} src\_port [port]} & 63866 & 5524 /\allowbreak{} 41641 /\allowbreak{} 59158 & above p95 & +0.03521407481974768\\
+Destination port\newline {\color{muted} dst\_port [port]} & 80 & 53 /\allowbreak{} 80 /\allowbreak{} 8080 & within p05 to p95 & +0.004866465991819647\\
+Flow duration\newline {\color{muted} duration [s]} & 5.640023 & 0.000112 /\allowbreak{} 15.725039 /\allowbreak{} 124.7997848 & within p05 to p95 & +0.01869931552392335\\
+Source bytes\newline {\color{muted} src\_bytes [B]} & 9941 & 0 /\allowbreak{} 1108 /\allowbreak{} 45000 & within p05 to p95 & +0.010758800128019386\\
+Destination bytes\newline {\color{muted} dst\_bytes [B]} & 43954 & 0 /\allowbreak{} 2334 /\allowbreak{} 9400470 & within p05 to p95 & +0.06098506829550304\\
+Missed bytes\newline {\color{muted} missed\_bytes [B]} & 0 & 0 /\allowbreak{} 0 /\allowbreak{} 0 & within p05 to p95 & +0\\
+Source packets\newline {\color{muted} src\_pkts [packets]} & 214 & 1 /\allowbreak{} 22 /\allowbreak{} 3870 & within p05 to p95 & -0.009111053167695435\\
+Source IP bytes\newline {\color{muted} src\_ip\_bytes [B]} & 31026 & 72 /\allowbreak{} 2956 /\allowbreak{} 450412 & within p05 to p95 & -0.002075661241250913\\
+Destination packets\newline {\color{muted} dst\_pkts [packets]} & 210 & 0 /\allowbreak{} 22 /\allowbreak{} 11243.199999999633 & within p05 to p95 & +0.002297667168078697\\
+Destination IP bytes\newline {\color{muted} dst\_ip\_bytes [B]} & 98844 & 0 /\allowbreak{} 4075 /\allowbreak{} 14161853.199999582 & within p05 to p95 & -0.019631905968492024\\
+IP protocol number\newline {\color{muted} ip\_proto [code]} & 6 (TCP) & 6 /\allowbreak{} 6 /\allowbreak{} 17 & Code only & +0.0006548035954398434\\
+HTTP transaction depth\newline {\color{muted} http\_trans\_depth [count]} & 1 & 0 /\allowbreak{} 0 /\allowbreak{} 152 & within p05 to p95 & +0.021175936999537317\\
+File total bytes\newline {\color{muted} files\_total\_bytes [B]} & 274 & 0 /\allowbreak{} 0 /\allowbreak{} 126173 & within p05 to p95 & +0.06083289987558925\\
+GET method flag\newline {\color{muted} is\_GET\_mthd [flag]} & 1 & 0 /\allowbreak{} 0 /\allowbreak{} 1 & within p05 to p95 & +0.006033277209139549\\
+HTTP error flag\newline {\color{muted} http\_status\_error [flag]} & 1 & 0 /\allowbreak{} 0 /\allowbreak{} 0 & above p95 & +0.39276741502032164\\
+File transfer flag\newline {\color{muted} is\_file\_transfered [flag]} & 1 & 0 /\allowbreak{} 0 /\allowbreak{} 1 & within p05 to p95 & +0.02603371367757274\\
+Transport protocol\newline {\color{muted} proto [category]} & TCP & Mode tcp & matches mode & +0.001037754724177976\\
+Service\newline {\color{muted} service [category]} & http & Mode http & matches mode & +0.009715062753578398\\
+Connection state\newline {\color{muted} conn\_state [category]} & SF & Mode SF & matches mode & +0.12076675300610513\\
+\bottomrule
+\end{tabular}\par
+
+}
+Evidence IDs: T1 /\allowbreak{} raw feature name; T4 /\allowbreak{} class /\allowbreak{} raw feature name. SHAP refers to the explained class. Original inspected values and full IDs are retained in the trace and evidence index. Unrecognized categories retain the agent's sanitized representation.\par
+\newpage
+\sectiontitle{Hypothesis comparison and security context}
+Each hypothesis shows its Random Forest score and selected supporting or opposing model contributions. Neither attribution nor a retrieved description independently proves an attack.\par
+{\small\setlength{\parskip}{3pt}
+\subhead{Selected hypothesis: Web attack}
+RF score 0.924; baseline 0.183. Retained provisionally.\par
+HTTP error flag: 1 flag (above p95). SHAP +0.3927674. Recorded HTTP error indicator; does not identify an exploit. [T1/\allowbreak{}http\_status\_error; T4/\allowbreak{}web/\allowbreak{}http\_status\_error]\par
+Connection state: SF category (matches benign mode SF). SHAP +0.1207668. Transport-state category; cannot establish login or application outcomes. [T1/\allowbreak{}conn\_state; T4/\allowbreak{}web/\allowbreak{}conn\_state]\par
+Destination IP bytes: 98844 B (within p05 to p95). SHAP -0.01963191. Destination-side IP traffic volume, including protocol overhead. [T1/\allowbreak{}dst\_ip\_bytes; T4/\allowbreak{}web/\allowbreak{}dst\_ip\_bytes]\par
+Reference [T3/\allowbreak{}web; K-WEB-2]: OWASP: Cross Site Scripting. Cross-site scripting involves untrusted input executed in a browser context. HTTP status and byte counts alone cannot identify the script content or execution.\par
+Limit: HTTP fields describe a transaction. They cannot reveal an exploit string or its execution. https:/\allowbreak{}/\allowbreak{}community.owasp.org/\allowbreak{}attacks/\allowbreak{}xss/\allowbreak{}\par
+\subhead{Alternative investigated: Benign}
+RF score 0.036; baseline 0.166. Not selected; cannot be ruled out.\par
+Connection state: SF category (matches benign mode SF). SHAP +0.0364041. Transport-state category; cannot establish login or application outcomes. [T1/\allowbreak{}conn\_state; T4/\allowbreak{}benign/\allowbreak{}conn\_state]\par
+Destination bytes: 43954 B (within p05 to p95). SHAP +0.02655956. Destination-side payload volume; does not establish service availability. [T1/\allowbreak{}dst\_bytes; T4/\allowbreak{}benign/\allowbreak{}dst\_bytes]\par
+HTTP error flag: 1 flag (above p95). SHAP -0.2165738. Recorded HTTP error indicator; does not identify an exploit. [T1/\allowbreak{}http\_status\_error; T4/\allowbreak{}benign/\allowbreak{}http\_status\_error]\par
+Reference [T3/\allowbreak{}benign; K-CONN-1]: Zeek connection record (v6.2.1). SF denotes normal establishment and termination; S0 indicates an observed attempt without a response; REJ indicates a rejected attempt; RSTR indicates a reset from the responder. Connection state does not by itself identify malicious intent.\par
+Limit: Transport state can look routine during malicious application activity. https:/\allowbreak{}/\allowbreak{}docs.zeek.org/\allowbreak{}en/\allowbreak{}v6.2.1/\allowbreak{}scripts/\allowbreak{}base/\allowbreak{}protocols/\allowbreak{}conn/\allowbreak{}main.zeek.html\par
+}
+\sectiontitle{Final disposition and follow-up}
+Suspected family: Web attack. Incident remains unconfirmed; medium triage priority, impact unknown.\par
+Alternative explanation: Ordinary browser activity and application errors remain plausible.\par
+Missing information: HTTP fields describe a transaction. They cannot reveal an exploit string or its execution.\par
+Next step: Review application logs and authorized request evidence before escalation.\par
+\newpage
+\sectiontitle{Execution and evidence traceability}
+The following records describe actual execution, not planned actions. A structurally valid incomplete run is not a completed assessment.\par
+{\small
+\begin{tabular}{@{}p{2.4in}p{1.5in}p{1.2in}p{1.4in}@{}}
+\toprule
+Call /\allowbreak{} tool & Status & Records & Seconds\\
+\midrule
+T1 /\allowbreak{} inspect & ok & 19 & 0.002\\
+T2 /\allowbreak{} detect & ok & 1 & 0.158\\
+T3 /\allowbreak{} retrieve & ok & 2 & 0.010\\
+T4 /\allowbreak{} explain & ok & 114 & 0.232\\
+\bottomrule
+\end{tabular}\par
+
+}
+{\small
+\begin{tabular}{@{}p{3.65in}p{2.9in}@{}}
+\toprule
+Validation metric & Result\\
+\midrule
+All four required tools & Yes\\
+Evidence contract & Valid\\
+References resolved & 13/\allowbreak{}13\\
+Observation-to-attribution alignment & 6/\allowbreak{}6\\
+Correct class mapping & 6/\allowbreak{}6\\
+Validation issues & None\\
+\bottomrule
+\end{tabular}\par
+
+}
+\subhead{Exact detector scores (uncalibrated)}
+{\small
+\begin{tabular}{@{}p{1.42in}p{1.83in}p{1.42in}p{1.83in}@{}}
+\toprule
+Traffic family & Stored score & Traffic family & Stored score\\
+\midrule
+Benign & 0.03621031746031746 & DoS & 0\\
+Brute force & 0.015873015873015872 & Probe /\allowbreak{} scanning & 0.024305555555555552\\
+DDoS & 0 & Web attack & 0.923611111111111\\
+\bottomrule
+\end{tabular}\par
+
+}
+\subhead{Measured resources}
+{\small
+\begin{tabular}{@{}p{3.65in}p{2.9in}@{}}
+\toprule
+Metric & Measured result\\
+\midrule
+Investigation wall time & 5.556 s\\
+Language model calls /\allowbreak{} input /\allowbreak{} output tokens & 3 /\allowbreak{} 1204 /\allowbreak{} 25\\
+Language model call elapsed time & 5.145 s\\
+Total tool execution time & 0.403 s\\
+Peak sampled Python resident memory (RSS) & 194.7 MiB\\
+Minimum sampled available memory & 545.7 MiB\\
+Maximum sampled swap used & Unavailable\\
+Memory samples & 22\\
+\bottomrule
+\end{tabular}\par
+
+}
+Time excludes report compilation and model startup. Resident set size (RSS) is Python process memory, not total Ollama allocation. Available memory is sampled; no energy measurement is inferred. MiB and GiB are binary memory units.\par
+System memory: 8.00 GiB; page size: 16 KiB; system-reported free percentage: 13\%.\par
+Runtime residency: netslab-qwen3-4b:latest /\allowbreak{} context 4096 tokens /\allowbreak{} reported allocation 2.96 GiB (3,181,631,242 bytes).\par
+\subhead{Reproducibility and artifact identifiers}
+Agent: frozen Bound Evidence; configuration bound; model netslab-qwen3-4b:latest.\par
+Detector: netslab-rf75-mf50-depth30-seed73-v1 /\allowbreak{} SHA-256 c3fa1568615e8f26... (full digest in JSON).\par
+Model configured digest: 5208f207dd690018...; full identifier in frozen configuration. Evidence IDs in brackets are shortened by removing the investigation prefix Id9b415a8214946/\allowbreak{}; exact IDs in report\_evidence\_index.json and trace.jsonl.\par
+Companion files (same directory): assessment.json, metrics.json, trace.jsonl, report\_evidence\_index.json. All raw evidence, exact numerical precision and complete execution actions are preserved there.\par
+\end{document}

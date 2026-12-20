@@ -1,0 +1,8 @@
+{
+  "preparation_s": 34.316,
+  "model_fit_s": 2.883,
+  "evaluation_and_output_s": 8.595,
+  "total_s": 45.793,
+  "process_peak_rss_mb": 1730.86,
+  "note": "One cold Python process; CSV read, split selection and detector fit are setup costs outside steady-state investigation."
+}

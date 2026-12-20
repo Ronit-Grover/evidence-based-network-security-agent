@@ -1,0 +1,13 @@
+{
+  "wall_s": 5.555981916026212,
+  "input_tokens": 1204,
+  "output_tokens": 25,
+  "llm_calls": 3,
+  "tool_calls": 4,
+  "tool_time_s": 0.40273795899702236,
+  "samples": 22,
+  "min_available_mib": 545.7,
+  "peak_harness_rss_mib": 194.7,
+  "max_swap_used_mib": null,
+  "memory_pressure_after": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 13%"
+}

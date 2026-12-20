@@ -1,0 +1,203 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[letterpaper,top=.76in,bottom=.72in,left=.68in,right=.68in]{geometry}
+\usepackage{booktabs,xcolor}
+\definecolor{navy}{HTML}{19334F}
+\definecolor{blue}{HTML}{315D80}
+\definecolor{muted}{HTML}{526170}
+\definecolor{pale}{HTML}{EDF3F7}
+\definecolor{warm}{HTML}{9C5438}
+\definecolor{line}{HTML}{CBD5DE}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.16}
+\raggedright
+\sloppy
+\makeatletter
+\def\ps@soc{\def\@oddhead{\small\sffamily\color{navy}NETWORK SECURITY INVESTIGATION\hfill CASE REPORT}\def\@oddfoot{\small\sffamily\color{muted}LOCAL EVIDENCE-BASED ANALYSIS\hfill\thepage}\let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{soc}
+\newcommand{\sectiontitle}[1]{\par\vspace{5pt}{\sffamily\bfseries\large\color{navy}#1\par}\vspace{2pt}{\color{line}\hrule}\vspace{4pt}}
+\newcommand{\subhead}[1]{\par\vspace{4pt}{\sffamily\bfseries\color{navy}#1\par}}
+\newcommand{\banner}[1]{\par\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\sffamily\color{navy}#1}}\par}
+\begin{document}
+{\sffamily\bfseries\Huge\color{navy} Incident investigation\par}
+Single network flow  /\allowbreak{}  Local security triage\par
+{\small
+\begin{tabular}{@{}p{3.3in}p{3.3in}@{}}
+\toprule
+Case ID & Investigation ID\\
+\midrule
+flow-3d9db0295510ee99ad2baa9a & If914e45cacb64f\\
+\bottomrule
+\end{tabular}\par
+
+}
+\banner{Distributed denial of service (DDoS)  /\allowbreak{}  Completed; incident unconfirmed  /\allowbreak{}  medium triage priority, impact unknown}
+\sectiontitle{Executive assessment}
+\subhead{What happened}
+One recorded Transmission Control Protocol (TCP) flow from port 43286 to port 8080 lasted 0.00038 seconds. It carried 33 source and 24 destination packets, with 289 and 127 payload bytes, respectively. These are single-flow totals. [T1]\par
+The agent selected Distributed denial of service (DDoS) as the suspected traffic family.\par
+\subhead{Why it was flagged}
+Leading reviewed feature: Source bytes = 289 bytes (within the central benign training range). It raises the DDoS model score by 0.103 score units. Source-side payload volume; does not reveal payload content. [T1/\allowbreak{}src\_bytes; T3/\allowbreak{}ddos/\allowbreak{}src\_bytes]\par
+The agent retained the detector-leading family after reviewing alternatives.\par
+\subhead{Why the incident remains unconfirmed}
+The selected observations do not show a reference-range departure or categorical mode difference that independently establishes suspicious behavior.\par
+One connection cannot establish distributed sources, coordination or service degradation. A busy legitimate service could show similar traffic.\par
+\subhead{Recommended next action}
+Check source diversity and service availability with aggregate telemetry.\par
+\sectiontitle{Intrusion detection}
+Random Forest (RF) prediction: DDoS. Runner-up: Benign. Score margin: 0.917 (91.7 percentage points). [T2]\par
+{\small\begin{tabular}{@{}p{1.45in}p{3.55in}r@{}}\toprule Traffic family & Relative score (0--1) & Score\\\midrule
+DDoS & {\color{blue}\rule{3.210409in}{8pt}} & 0.944\\
+Benign & {\color{blue}\rule{0.092896in}{8pt}} & 0.027\\
+DoS & {\color{blue}\rule{0.088439in}{8pt}} & 0.026\\
+Probe /\allowbreak{} scanning & {\color{blue}\rule{0.008255in}{8pt}} & 0.002\\
+Brute force & {\color{blue}\rule{0.000000in}{8pt}} & 0.000\\
+Web attack & {\color{blue}\rule{0.000000in}{8pt}} & 0.000\\
+\bottomrule\end{tabular}}\par
+Scores are rounded, uncalibrated outputs on a 0-1 scale, not attack probabilities or impact estimates. DoS = denial of service; DDoS = distributed DoS. Full precision is in the technical audit.\par
+\newpage
+\sectiontitle{Traffic inspection and model explanation}
+TreeSHAP (SHapley Additive exPlanations) attributes the detector score to observed features; it does not prove the attack mechanism.\par
+Explained class: DDoS. Baseline: 0.1826546; final RF score: 0.94423808. Grouped attribution sum: +0.7615835. Additivity residual: +1.154632e-14.\par
+{\small\begin{tabular}{@{}p{1.6in}p{1.3in}p{2.2in}r@{}}\toprule Feature & Observed & Opposes \quad \rule{.4pt}{8pt} \quad Supports & Signed SHAP\\\midrule
+Source bytes & 289 & \makebox[1in]{}\textcolor{muted}{\rule{.4pt}{8pt}}{\color{blue}\rule{0.96000in}{8pt}} & +0.1032608\\
+Source port & 43286 & \makebox[1in]{}\textcolor{muted}{\rule{.4pt}{8pt}}{\color{blue}\rule{0.95940in}{8pt}} & +0.1031959\\
+Destination port & 8080 & \makebox[1in][r]{\color{warm}\rule{0.03503in}{8pt}}\textcolor{muted}{\rule{.4pt}{8pt}} & -0.00376798\\
+\bottomrule\end{tabular}}\par
+Signed contributions in score units; bars share a scale. Positive raises and negative lowers this class score. The full sum includes all grouped features, not only the chart.\par
+\subhead{Observed flow register}
+Benign training reference: 5th percentile (p05) /\allowbreak{} median /\allowbreak{} 95th percentile (p95), or mode (most common category). Ranges are descriptive, not anomaly thresholds. Internet Protocol (IP) numbers identify protocols, not ordered quantities: 6 = TCP, 17 = UDP (User Datagram Protocol). Saved code percentiles are retained for reproducibility. HTTP = Hypertext Transfer Protocol.\par
+{\footnotesize\renewcommand{\arraystretch}{1.0}
+\begin{tabular}{@{}p{1.5in}p{0.82in}p{1.72in}p{1.08in}p{1.43in}@{}}
+\toprule
+Feature [unit] & Observed & Benign reference & Relation & SHAP (full precision)\\
+\midrule
+Source port\newline {\color{muted} src\_port [port]} & 43286 & 5524 /\allowbreak{} 41641 /\allowbreak{} 59158 & within p05 to p95 & +0.10319585973100091\\
+Destination port\newline {\color{muted} dst\_port [port]} & 8080 & 53 /\allowbreak{} 80 /\allowbreak{} 8080 & within p05 to p95 & -0.003767980249224821\\
+Flow duration\newline {\color{muted} duration [s]} & 0.00038 & 0.000112 /\allowbreak{} 15.725039 /\allowbreak{} 124.7997848 & within p05 to p95 & +0.09123372780241946\\
+Source bytes\newline {\color{muted} src\_bytes [B]} & 289 & 0 /\allowbreak{} 1108 /\allowbreak{} 45000 & within p05 to p95 & +0.10326080664670333\\
+Destination bytes\newline {\color{muted} dst\_bytes [B]} & 127 & 0 /\allowbreak{} 2334 /\allowbreak{} 9400470 & within p05 to p95 & +0.04870050132500461\\
+Missed bytes\newline {\color{muted} missed\_bytes [B]} & 0 & 0 /\allowbreak{} 0 /\allowbreak{} 0 & within p05 to p95 & +1.0315556994416302e-05\\
+Source packets\newline {\color{muted} src\_pkts [packets]} & 33 & 1 /\allowbreak{} 22 /\allowbreak{} 3870 & within p05 to p95 & +0.04451252830825153\\
+Source IP bytes\newline {\color{muted} src\_ip\_bytes [B]} & 2607 & 72 /\allowbreak{} 2956 /\allowbreak{} 450412 & within p05 to p95 & +0.09792536175971511\\
+Destination packets\newline {\color{muted} dst\_pkts [packets]} & 24 & 0 /\allowbreak{} 22 /\allowbreak{} 11243.199999999633 & within p05 to p95 & +0.0106780083860935\\
+Destination IP bytes\newline {\color{muted} dst\_ip\_bytes [B]} & 1653 & 0 /\allowbreak{} 4075 /\allowbreak{} 14161853.199999582 & within p05 to p95 & +0.050670082984358544\\
+IP protocol number\newline {\color{muted} ip\_proto [code]} & 6 (TCP) & 6 /\allowbreak{} 6 /\allowbreak{} 17 & Code only & +0.0023353726853742344\\
+HTTP transaction depth\newline {\color{muted} http\_trans\_depth [count]} & 1 & 0 /\allowbreak{} 0 /\allowbreak{} 152 & within p05 to p95 & +0.014815755625638314\\
+File total bytes\newline {\color{muted} files\_total\_bytes [B]} & 0 & 0 /\allowbreak{} 0 /\allowbreak{} 126173 & within p05 to p95 & +0.028995713467318274\\
+GET method flag\newline {\color{muted} is\_GET\_mthd [flag]} & 0 & 0 /\allowbreak{} 0 /\allowbreak{} 1 & within p05 to p95 & +0.0025231012262169673\\
+HTTP error flag\newline {\color{muted} http\_status\_error [flag]} & 0 & 0 /\allowbreak{} 0 /\allowbreak{} 0 & within p05 to p95 & +0.052422732328637686\\
+File transfer flag\newline {\color{muted} is\_file\_transfered [flag]} & 0 & 0 /\allowbreak{} 0 /\allowbreak{} 1 & within p05 to p95 & +0.031748526310086754\\
+Transport protocol\newline {\color{muted} proto [category]} & TCP & Mode tcp & matches mode & +0.01920710633397069\\
+Service\newline {\color{muted} service [category]} & - (unrecorded) & Mode http & differs from mode & +0.044575977277538516\\
+Connection state\newline {\color{muted} conn\_state [category]} & SF & Mode SF & matches mode & +0.01853998618082705\\
+\bottomrule
+\end{tabular}\par
+
+}
+Evidence IDs: T1 /\allowbreak{} raw feature name; T3 /\allowbreak{} class /\allowbreak{} raw feature name. SHAP refers to the explained class. Original inspected values and full IDs are retained in the trace and evidence index. Unrecognized categories retain the agent's sanitized representation.\par
+\newpage
+\sectiontitle{Hypothesis comparison and security context}
+Each hypothesis shows its Random Forest score and selected supporting or opposing model contributions. Neither attribution nor a retrieved description independently proves an attack.\par
+{\small\setlength{\parskip}{3pt}
+\subhead{Selected hypothesis: DDoS}
+RF score 0.944; baseline 0.183. Retained provisionally.\par
+Source bytes: 289 B (within p05 to p95). SHAP +0.1032608. Source-side payload volume; does not reveal payload content. [T1/\allowbreak{}src\_bytes; T3/\allowbreak{}ddos/\allowbreak{}src\_bytes]\par
+Source port: 43286 port (within p05 to p95). SHAP +0.1031959. Identifies the source transport endpoint; does not identify an attacker. [T1/\allowbreak{}src\_port; T3/\allowbreak{}ddos/\allowbreak{}src\_port]\par
+Destination port: 8080 port (within p05 to p95). SHAP -0.00376798. Identifies the destination transport endpoint; does not prove which service or activity occurred. [T1/\allowbreak{}dst\_port; T3/\allowbreak{}ddos/\allowbreak{}dst\_port]\par
+Reference [T4/\allowbreak{}ddos; K-DOS-1]: MITRE ATT\&CK T1498: Network Denial of Service. Network denial of service seeks to degrade or block availability and may involve high-volume direct traffic. Flow-level packet counts alone do not establish service degradation or that traffic came from multiple distributed senders.\par
+Limit: One connection cannot establish distributed sources, coordination or service degradation. https:/\allowbreak{}/\allowbreak{}attack.mitre.org/\allowbreak{}techniques/\allowbreak{}T1498/\allowbreak{}\par
+\subhead{Alternative investigated: Benign}
+RF score 0.027; baseline 0.166. Not selected; cannot be ruled out.\par
+Connection state: SF category (matches benign mode SF). SHAP +0.07565919. Transport-state category; cannot establish login or application outcomes. [T1/\allowbreak{}conn\_state; T3/\allowbreak{}benign/\allowbreak{}conn\_state]\par
+HTTP error flag: 0 flag (within p05 to p95). SHAP +0.04844927. Recorded HTTP error indicator; does not identify an exploit. [T1/\allowbreak{}http\_status\_error; T3/\allowbreak{}benign/\allowbreak{}http\_status\_error]\par
+Source IP bytes: 2607 B (within p05 to p95). SHAP -0.05004657. Source-side IP traffic volume, including protocol overhead. [T1/\allowbreak{}src\_ip\_bytes; T3/\allowbreak{}benign/\allowbreak{}src\_ip\_bytes]\par
+Reference [T4/\allowbreak{}benign; K-CONN-1]: Zeek connection record (v6.2.1). SF denotes normal establishment and termination; S0 indicates an observed attempt without a response; REJ indicates a rejected attempt; RSTR indicates a reset from the responder. Connection state does not by itself identify malicious intent.\par
+Limit: Transport state can look routine during malicious application activity. https:/\allowbreak{}/\allowbreak{}docs.zeek.org/\allowbreak{}en/\allowbreak{}v6.2.1/\allowbreak{}scripts/\allowbreak{}base/\allowbreak{}protocols/\allowbreak{}conn/\allowbreak{}main.zeek.html\par
+\subhead{Alternative investigated: DoS}
+RF score 0.026; baseline 0.183. Not selected; cannot be ruled out.\par
+Source bytes: 289 B (within p05 to p95). SHAP +0.03734961. Source-side payload volume; does not reveal payload content. [T1/\allowbreak{}src\_bytes; T3/\allowbreak{}dos/\allowbreak{}src\_bytes]\par
+Source IP bytes: 2607 B (within p05 to p95). SHAP +0.01955128. Source-side IP traffic volume, including protocol overhead. [T1/\allowbreak{}src\_ip\_bytes; T3/\allowbreak{}dos/\allowbreak{}src\_ip\_bytes]\par
+Connection state: SF category (matches benign mode SF). SHAP -0.08171499. Transport-state category; cannot establish login or application outcomes. [T1/\allowbreak{}conn\_state; T3/\allowbreak{}dos/\allowbreak{}conn\_state]\par
+Reference [T4/\allowbreak{}dos; K-DOS-1]: MITRE ATT\&CK T1498: Network Denial of Service. Network denial of service seeks to degrade or block availability and may involve high-volume direct traffic. Flow-level packet counts alone do not establish service degradation or that traffic came from multiple distributed senders.\par
+Limit: Neither aggregate request rate nor availability loss is observed. https:/\allowbreak{}/\allowbreak{}attack.mitre.org/\allowbreak{}techniques/\allowbreak{}T1498/\allowbreak{}\par
+}
+\sectiontitle{Final disposition and follow-up}
+Suspected family: DDoS. Incident remains unconfirmed; medium triage priority, impact unknown.\par
+Alternative explanation: A busy legitimate service could show similar traffic.\par
+Missing information: One connection cannot establish distributed sources, coordination or service degradation.\par
+Review flags: missing or unfamiliar field.\par
+Next step: Check source diversity and service availability with aggregate telemetry.\par
+\newpage
+\sectiontitle{Execution and evidence traceability}
+The following records describe actual execution, not planned actions. A structurally valid incomplete run is not a completed assessment.\par
+{\small
+\begin{tabular}{@{}p{2.4in}p{1.5in}p{1.2in}p{1.4in}@{}}
+\toprule
+Call /\allowbreak{} tool & Status & Records & Seconds\\
+\midrule
+T1 /\allowbreak{} inspect & ok & 19 & 0.014\\
+T2 /\allowbreak{} detect & ok & 1 & 0.717\\
+T3 /\allowbreak{} explain & ok & 114 & 0.564\\
+T4 /\allowbreak{} retrieve & ok & 3 & 0.012\\
+\bottomrule
+\end{tabular}\par
+
+}
+{\small
+\begin{tabular}{@{}p{3.65in}p{2.9in}@{}}
+\toprule
+Validation metric & Result\\
+\midrule
+All four required tools & Yes\\
+Evidence contract & Valid\\
+References resolved & 19/\allowbreak{}19\\
+Observation-to-attribution alignment & 9/\allowbreak{}9\\
+Correct class mapping & 9/\allowbreak{}9\\
+Validation issues & None\\
+\bottomrule
+\end{tabular}\par
+
+}
+\subhead{Exact detector scores (uncalibrated)}
+{\small
+\begin{tabular}{@{}p{1.42in}p{1.83in}p{1.42in}p{1.83in}@{}}
+\toprule
+Traffic family & Stored score & Traffic family & Stored score\\
+\midrule
+Benign & 0.027322345262279515 & DoS & 0.026011556252876575\\
+Brute force & 0 & Probe /\allowbreak{} scanning & 0.002428015790084756\\
+DDoS & 0.9442380826947591 & Web attack & 0\\
+\bottomrule
+\end{tabular}\par
+
+}
+\subhead{Measured resources}
+{\small
+\begin{tabular}{@{}p{3.65in}p{2.9in}@{}}
+\toprule
+Metric & Measured result\\
+\midrule
+Investigation wall time & 8.752 s\\
+Language model calls /\allowbreak{} input /\allowbreak{} output tokens & 3 /\allowbreak{} 1445 /\allowbreak{} 31\\
+Language model call elapsed time & 7.416 s\\
+Total tool execution time & 1.307 s\\
+Peak sampled Python resident memory (RSS) & 106.8 MiB\\
+Minimum sampled available memory & 492.6 MiB\\
+Maximum sampled swap used & Unavailable\\
+Memory samples & 33\\
+\bottomrule
+\end{tabular}\par
+
+}
+Time excludes report compilation and model startup. Resident set size (RSS) is Python process memory, not total Ollama allocation. Available memory is sampled; no energy measurement is inferred. MiB and GiB are binary memory units.\par
+System memory: 8.00 GiB; page size: 16 KiB; system-reported free percentage: 12\%.\par
+Runtime residency: netslab-qwen3-4b:latest /\allowbreak{} context 4096 tokens /\allowbreak{} reported allocation 2.96 GiB (3,181,631,242 bytes).\par
+\subhead{Reproducibility and artifact identifiers}
+Agent: frozen Bound Evidence; configuration bound; model netslab-qwen3-4b:latest.\par
+Detector: netslab-rf75-mf50-depth30-seed73-v1 /\allowbreak{} SHA-256 c3fa1568615e8f26... (full digest in JSON).\par
+Model configured digest: 5208f207dd690018...; full identifier in frozen configuration. Evidence IDs in brackets are shortened by removing the investigation prefix If914e45cacb64f/\allowbreak{}; exact IDs in report\_evidence\_index.json and trace.jsonl.\par
+Companion files (same directory): assessment.json, metrics.json, trace.jsonl, report\_evidence\_index.json. All raw evidence, exact numerical precision and complete execution actions are preserved there.\par
+\end{document}

@@ -1,0 +1,66 @@
+[
+  {
+    "passage_id": "K-BRUTE-1",
+    "title": "MITRE ATT&CK T1110: Brute Force",
+    "url": "https://attack.mitre.org/techniques/T1110/",
+    "text": "Brute force involves repeated attempts to guess credentials against an authentication service or acquired hashes. A connection record alone does not reveal submitted passwords or whether authentication succeeded.",
+    "keywords": "bruteforce ssh ftp authentication credential guessing attempts",
+    "provenance": "Curated paraphrase; source URL retained; original six inherited from prior prototype; two protocol entries verified 2026-12-19."
+  },
+  {
+    "passage_id": "K-PROBE-1",
+    "title": "MITRE ATT&CK T1046: Network Service Discovery",
+    "url": "https://attack.mitre.org/techniques/T1046/",
+    "text": "Network service discovery can use port or service scanning to learn what runs on remote hosts. Confirming a scan requires a sequence across ports or hosts; one flow cannot establish that sequence.",
+    "keywords": "probe portscan scan service discovery port host",
+    "provenance": "Curated paraphrase; source URL retained; original six inherited from prior prototype; two protocol entries verified 2026-12-19."
+  },
+  {
+    "passage_id": "K-DOS-1",
+    "title": "MITRE ATT&CK T1498: Network Denial of Service",
+    "url": "https://attack.mitre.org/techniques/T1498/",
+    "text": "Network denial of service seeks to degrade or block availability and may involve high-volume direct traffic. Flow-level packet counts alone do not establish service degradation or that traffic came from multiple distributed senders.",
+    "keywords": "dos ddos flood denial service packets volume distributed availability",
+    "provenance": "Curated paraphrase; source URL retained; original six inherited from prior prototype; two protocol entries verified 2026-12-19."
+  },
+  {
+    "passage_id": "K-DOS-2",
+    "title": "MITRE ATT&CK T1498.001: Direct Network Flood",
+    "url": "https://attack.mitre.org/techniques/T1498/001/",
+    "text": "A direct network flood sends high traffic volume toward a target service or network and may use different protocols. Confirming impact requires additional service or network telemetry.",
+    "keywords": "syn tcp udp icmp flood ddos dos direct network traffic",
+    "provenance": "Curated paraphrase; source URL retained; original six inherited from prior prototype; two protocol entries verified 2026-12-19."
+  },
+  {
+    "passage_id": "K-WEB-1",
+    "title": "OWASP: SQL Injection",
+    "url": "https://community.owasp.org/attacks/SQL_Injection",
+    "text": "SQL injection places crafted input in application requests to change a database query. Aggregated HTTP flow metadata without payloads cannot establish that an injection string was present.",
+    "keywords": "web sql injection http application query",
+    "provenance": "Curated paraphrase; source URL retained; original six inherited from prior prototype; two protocol entries verified 2026-12-19."
+  },
+  {
+    "passage_id": "K-WEB-2",
+    "title": "OWASP: Cross Site Scripting",
+    "url": "https://community.owasp.org/attacks/xss/",
+    "text": "Cross-site scripting involves untrusted input executed in a browser context. HTTP status and byte counts alone cannot identify the script content or execution.",
+    "keywords": "web xss cross site scripting http browser",
+    "provenance": "Curated paraphrase; source URL retained; original six inherited from prior prototype; two protocol entries verified 2026-12-19."
+  },
+  {
+    "passage_id": "K-CONN-1",
+    "title": "Zeek connection record (v6.2.1)",
+    "url": "https://docs.zeek.org/en/v6.2.1/scripts/base/protocols/conn/main.zeek.html",
+    "text": "SF denotes normal establishment and termination; S0 indicates an observed attempt without a response; REJ indicates a rejected attempt; RSTR indicates a reset from the responder. Connection state does not by itself identify malicious intent.",
+    "keywords": "benign probe tcp connection state SF S0 REJ RSTR reset ordinary",
+    "provenance": "Curated paraphrase; source URL retained; original six inherited from prior prototype; two protocol entries verified 2026-12-19."
+  },
+  {
+    "passage_id": "K-FTP-1",
+    "title": "RFC 959: File Transfer Protocol, section 4.1.1",
+    "url": "https://www.rfc-editor.org/rfc/rfc959.html",
+    "text": "FTP access control uses user identification and password commands and server reply codes. Aggregated flow metadata does not expose these exchanges, so it cannot distinguish normal FTP, guessing credentials, or discovery solely from port and service.",
+    "keywords": "ftp bruteforce probe benign credentials authentication password port 21",
+    "provenance": "Curated paraphrase; source URL retained; original six inherited from prior prototype; two protocol entries verified 2026-12-19."
+  }
+]

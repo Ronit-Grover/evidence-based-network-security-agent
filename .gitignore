@@ -1,0 +1,34 @@
+# Credentials and local tooling
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+shap_env/
+.local/
+.cache/
+cache/
+mplcache/
+preview/
+.pytest_cache/
+# New local runs only (frozen results under final_eval/runs and efficiency_corrective/runs are intentionally retained)
+/runs-local/
+/outputs/
+# Large/private data and serialized model: installed locally, never accidentally committed
+*.joblib
+*.pkl
+*.gguf
+*.safetensors
+/part1_final/release/agent_inputs/test_flows.csv
+/part1_final/release/agent_inputs/validation_flows.csv
+/part1_final/release/evaluator_only/
+/data/
+# Archive and unpublished material
+*.zip
+*.tar.gz
+*.aux
+*.xdv

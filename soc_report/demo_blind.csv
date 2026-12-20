@@ -1,0 +1,2 @@
+case_id,src_port,dst_port,duration,src_bytes,dst_bytes,missed_bytes,src_pkts,src_ip_bytes,dst_pkts,dst_ip_bytes,ip_proto,http_trans_depth,files_total_bytes,is_GET_mthd,http_status_error,is_file_transfered,proto,service,conn_state
+flow-3d9db0295510ee99ad2baa9a,43286,8080,0.00038,289.0,127.0,0,33,2607,24,1653,6,1,0.0,0,0,0,tcp,-,SF

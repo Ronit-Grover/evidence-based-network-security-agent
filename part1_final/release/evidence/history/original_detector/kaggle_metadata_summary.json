@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.kaggle.com/api/v1/datasets/view/netslabdemo/netslab-5g-oran-idd",
+  "retrieved_utc": "2026-12-17T17:45:56.092730+00:00",
+  "currentVersionNumber": 4,
+  "lastUpdated": "2025-08-13T19:30:34.663Z",
+  "licenseName": "Attribution 4.0 International (CC BY 4.0)",
+  "totalBytes": 145957931888,
+  "version_notes": [
+    {
+      "number": 4,
+      "notes": "Update 2025-08-13",
+      "creationDate": "2025-08-13T19:30:34.663Z"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "demo_run": {
+    "status": "accepted",
+    "family": "ddos",
+    "source_records": 137,
+    "validated_references": 19,
+    "pdf_bytes": 49580,
+    "features": 19,
+    "class_specific_attributions": 114,
+    "pages": 4
+  },
+  "cli_check_run": {
+    "status": "accepted",
+    "family": "web",
+    "source_records": 136,
+    "validated_references": 13,
+    "pdf_bytes": 48487,
+    "features": 19,
+    "class_specific_attributions": 114,
+    "pages": 4
+  }
+}
